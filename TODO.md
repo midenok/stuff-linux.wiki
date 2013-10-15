@@ -7,3 +7,12 @@ KDE stuff that needs oblagorazhivanie:
 XBMC 'random TV' mode
 
 ALSA hot-plug in middle of playback, channel controls
+
+* Toolbar for konsole;
+* ALSA params to mixer, hotplug;
+* XBMC TV mode (random playback from random place of files);
+* usb-creator-gtk: shows main HD in list, doesn't show HD name in acknowledge, doesn't save selections across startups, asks for a password in the middle of processing;
+* PulseAudio [Android port](http://www.freedesktop.org/wiki/Software/PulseAudio/Ports/Android/)
+* bash inter-process history
+* bash two prompts (one for history search and copy)
+* KDE clipboard widget (which constantly displays part of clipboard)
