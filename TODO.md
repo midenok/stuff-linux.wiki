@@ -16,3 +16,4 @@ ALSA hot-plug in middle of playback, channel controls
 * bash inter-process history
 * bash two prompts (one for history search and copy)
 * KDE clipboard widget (which constantly displays part of clipboard)
+* KDE widget to control brightness via DDC
