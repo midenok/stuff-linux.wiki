@@ -18,3 +18,4 @@ ALSA hot-plug in middle of playback, channel controls
 * KDE clipboard widget (which constantly displays part of clipboard)
 * KDE widget to control brightness via DDC
 * Befriend bluez-alsa and Skype (Skype even slows down when bluez-alsa is installed)
+* Xinerama with different DPI on each monitor
