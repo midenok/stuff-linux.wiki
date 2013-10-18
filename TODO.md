@@ -19,6 +19,7 @@ ALSA hot-plug in middle of playback, channel controls
 * KDE widget to control brightness via DDC
 * Befriend bluez-alsa and Skype (Skype even slows down when bluez-alsa is installed)
 * Xinerama with different DPI on each monitor
+* halevt [replacement](http://unix.stackexchange.com/questions/11472/automount-usb-drives-with-no-gui-requirement-halevt-replacement)
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
