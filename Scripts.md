@@ -1,6 +1,6 @@
 ### extract-audio
 Example:
-```
+```basic
 extract_audio Howl\'s_Moving_Castle_\(2004\)_\[1280x720,HDTV,x264,DTS\].mkv jpn -s 00:10 -e 120 -o out2.mp3
 ```
 
