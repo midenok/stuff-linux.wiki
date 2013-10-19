@@ -10,4 +10,5 @@ Create branch tracking remote:
 `git checkout -b local_branch remotes/origin/remote_branch`
 
 [Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
-[Tour](http://cworth.org/hgbook-git/tour/)
+[Tour](http://cworth.org/hgbook-git/tour/)  
+[Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
