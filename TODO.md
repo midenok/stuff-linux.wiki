@@ -20,6 +20,7 @@ ALSA hot-plug in middle of playback, channel controls
 * Befriend bluez-alsa and Skype (Skype even slows down when bluez-alsa is installed)
 * Xinerama with different DPI on each monitor
 * halevt [replacement](http://unix.stackexchange.com/questions/11472/automount-usb-drives-with-no-gui-requirement-halevt-replacement)
+* enable schroot to pass LD_LIBRARY_PATH
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
