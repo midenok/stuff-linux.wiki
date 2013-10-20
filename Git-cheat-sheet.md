@@ -3,19 +3,18 @@ git config --global credential.helper cache
 git config --global credential.helper "cache --timeout=3600"
 ```
 
-### When HTTPS asks for password replace it with SSH:  
+* When HTTPS asks for password replace it with SSH:  
 `git remote set-url origin git@github.com:username/repo.git` (from [here](http://stackoverflow.com/questions/6565357/git-push-requires-username-and-password)):
 
-### Create branch tracking remote:  
+* Create branch tracking remote:  
 `git checkout -b local_branch remotes/origin/remote_branch`
 
-### Attach local repo to remote (from [here](http://stackoverflow.com/questions/11188801/connect-local-repo-with-remote-repo)):
+* Attach local repo to remote (from [here](http://stackoverflow.com/questions/11188801/connect-local-repo-with-remote-repo)):
 ```basic
 git remote add origin <remote_repo_url>
 git push --all origin
 ```
 If you want to set all of your branches to automatically use this remote repo when you use git pull, add --set-upstream to the push:
-
 ```basic
 git push --all --set-upstream origin
 ```
