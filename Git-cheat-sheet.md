@@ -9,6 +9,17 @@ When HTTPS asks for password replace it with SSH:
 Create branch tracking remote:  
 `git checkout -b local_branch remotes/origin/remote_branch`
 
+Attach local repo to remote (from [here](http://stackoverflow.com/questions/11188801/connect-local-repo-with-remote-repo)):
+```basic
+git remote add origin <remote_repo_url>
+git push --all origin
+```
+If you want to set all of your branches to automatically use this remote repo when you use git pull, add --set-upstream to the push:
+
+```basic
+git push --all --set-upstream origin
+```
+
 [Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
 [Tour](http://cworth.org/hgbook-git/tour/)  
 [Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
