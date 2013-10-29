@@ -1,0 +1,23 @@
+#### Tips
+From [here:](http://askubuntu.com/questions/63977/policykit-is-not-initialised-in-custom-xsession-launched-via-lightdm)
+```
+#! /bin/bash
+ck-launch-session dbus-launch compiz &
+ck-launch-session dbus-launch gnome-settings-daemon &
+ck-launch-session dbus-launch docky &
+ck-launch-session dbus-launch synapse
+```
+
+##### The Session file
+
+Place this under `/usr/share/gnome-session/sessions` and name it `docky.session`
+
+```
+[GNOME Session]
+Name=Neither Ubuntu nor Gnome
+Required=windowmanager;panel;filemanager;
+Required-windowmanager=compiz
+Required-panel=docky
+Required-filemanager=nautilus
+DefaultApps=gnome-settings-daemon;synapse;
+```
