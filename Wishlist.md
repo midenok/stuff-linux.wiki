@@ -22,6 +22,7 @@ ALSA hot-plug in middle of playback, channel controls
 * halevt [replacement](http://unix.stackexchange.com/questions/11472/automount-usb-drives-with-no-gui-requirement-halevt-replacement)
 * enable schroot to pass LD_LIBRARY_PATH
 * GDB frontend that will dump STL containers data coveniently
+* apt-get configurable mirrors (f.ex. should try ru.archive.ubntu.com and if not found, then archive.ubuntu.com)
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
