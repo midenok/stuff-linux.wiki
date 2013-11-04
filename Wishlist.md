@@ -23,6 +23,7 @@ ALSA hot-plug in middle of playback, channel controls
 * enable schroot to pass LD_LIBRARY_PATH
 * GDB frontend that will dump STL containers data coveniently
 * apt-get configurable mirrors (f.ex. should try ru.archive.ubntu.com and if not found, then archive.ubuntu.com)
+* audacity plugin to search (for particular clip) inside audio files
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
