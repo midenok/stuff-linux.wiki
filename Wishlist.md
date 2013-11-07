@@ -24,7 +24,7 @@ ALSA hot-plug in middle of playback, channel controls
 * GDB frontend that will dump STL containers data coveniently
 * apt-get configurable mirrors (f.ex. should try ru.archive.ubntu.com and if not found, then archive.ubuntu.com)
 * audacity plugin to search (for particular clip) inside audio files
-* audacity center scroll ([wiki](http://wiki.audacityteam.org/wiki/Proposal_Smoother_Playback_Scrolling) [bug](http://bugzilla.audacityteam.org/show_bug.cgi?id=15))
+* audacity center scroll ([wiki](http://wiki.audacityteam.org/wiki/Proposal_Smoother_Playback_Scrolling); [bug](http://bugzilla.audacityteam.org/show_bug.cgi?id=15))
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
