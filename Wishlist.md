@@ -25,6 +25,7 @@ ALSA hot-plug in middle of playback, channel controls
 * apt-get configurable mirrors (f.ex. should try ru.archive.ubntu.com and if not found, then archive.ubuntu.com)
 * audacity plugin to search (for particular clip) inside audio files
 * audacity center scroll ([wiki](http://wiki.audacityteam.org/wiki/Proposal_Smoother_Playback_Scrolling); [bug](http://bugzilla.audacityteam.org/show_bug.cgi?id=15))
+* add toolbars to GIMP (look at toolbars from Audacity)
 
 From old patches_i_want.txt (Jul  9  2010):
 ```basic
