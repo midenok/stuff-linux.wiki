@@ -25,5 +25,5 @@ git push --all --set-upstream origin
 [Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
 
 #### About merge strategies
-http://stackoverflow.com/questions/14243397/what-are-gits-merge-strategies
-http://git.661346.n2.nabble.com/Merge-made-by-recursive-td6403712.html
+- http://stackoverflow.com/questions/14243397/what-are-gits-merge-strategies
+- http://git.661346.n2.nabble.com/Merge-made-by-recursive-td6403712.html
