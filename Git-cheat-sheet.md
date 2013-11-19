@@ -19,6 +19,13 @@ If you want to set all of your branches to automatically use this remote repo wh
 git push --all --set-upstream origin
 ```
 
+* Auto push after commit:
+Create file in `.git/hooks/post-commit` that contains the following:
+```
+#!/bin/sh
+git push
+```
+
 ### Links
 [Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
 [Tour](http://cworth.org/hgbook-git/tour/)  
