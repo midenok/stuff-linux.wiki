@@ -17,4 +17,6 @@ etc$ asdf
 * But, nevertheless the prompt retains its typed text
 * Commands are run without any problems
 
-Note: my newer system behaves differently, gluing panel command with subshell command (which is not very good, but better than above). 
+Note: my newer system behaves differently, gluing panel command with subshell command (which is not very good, but better than above).
+
+To be continued...
