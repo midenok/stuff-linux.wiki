@@ -1,7 +1,7 @@
 A long lasting disease of Midnight Commander in desynchronization of panels with command subshell.
 
 ##### To reproduce:
-1. type Ctrl+O$
+1. type Ctrl+O
 2. enter some string
 ```basic
 etc$ asdf
