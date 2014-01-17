@@ -4,6 +4,12 @@ Many restrain from Perl thinking it is 'write only' language. This not true. Per
 
 Imagine distant situation. You want to habituate yourself to go to gym regularly. And for this sake you've implanted a micro-bomb nearby your carotid. So if you won't come to gym at certain times, it will blow up and kill you. It has a micro-program that is connected to gym training machines, so if you won't do certain exercises with certain amounts it will blow up and kill you. Is it a good decision to train you in such a way? Well, maybe it will show some results. Maybe even you will survive and will have shaped body afterwards. But, if you take off this micro-bomb, you will stop to go to gym at once! You will not gain new habit to go to gym because of external motivation. The bomb will have impact only until it is disarmed. This is the property of any external force -- it will have the effect only while it exists.
 
-Well, maybe that example was too picturesque, but I tried to find for you the most primitive and understandable one. This will mean, that Python programmers will be as much good as language obligates them to be good. Unless, of course, they will have their own will. In this case, they will be good with any language. And Python, in fact, have very doubtful 'features' over more flexible languages like Perl. Let's try compare them.
+Well, maybe that example was too unusual, but I tried to find for you the most bold and understandable one. This will mean, that Python programmers will be as much good as language obligates them to be good. Unless, of course, they will have their own will. In this case, they will be good with any language. And Python, in fact, have very doubtful 'features' over more flexible languages like Perl. Let's try compare them.
+
+Python have native built-in exceptions. This is good. The bad side is that Python libraries overuse exceptions.
+
+Perl have ability to make custom exception system with 'eval/die'. The bad side is that for first time it requires efforts. The good side is that you can do anything you want: whether it will be logging or some kind of special handling -- you can hide anything you want behind exception system.
+
+To be continued...
 
 ### More possibilities is always good in good hands
