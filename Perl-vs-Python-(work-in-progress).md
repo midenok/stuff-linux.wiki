@@ -8,7 +8,7 @@ Well, maybe that example was too unusual, but I tried to find for you the most b
 
 Python have native built-in exceptions. This is good. The bad side is that Python libraries overuse exceptions.
 
-Perl have ability to make custom exception system with 'eval/die'. The bad side is that for first time it requires efforts. The good side is that you can do anything you want: whether it will be logging or some kind of special handling -- you can hide anything you want behind exception system.
+Perl have ability to make custom exception system with 'eval/die'. The bad side is that for first time it requires efforts. The good side is that you can do anything you want: whether it will be logging or some kind of special handling -- you can hide everything behind exception system!
 
 To be continued...
 
