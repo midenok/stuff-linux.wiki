@@ -1,0 +1,2 @@
+##### 1. Create boot USB flash
+1. Download ISO images. Lubuntu Daily [classic text install](http://cdimage.ubuntu.com/lubuntu/daily/current/) or [live graphic shell](http://cdimage.ubuntu.com/lubuntu/daily-live/current/) would be fine. As well as [latest stable](http://cdimage.ubuntu.com/lubuntu/releases/) ISOs.
