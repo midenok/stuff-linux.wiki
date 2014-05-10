@@ -1,3 +1,0 @@
-##### 1. Create boot USB flash
-1. Download ISO images. Lubuntu Daily [classic text install](http://cdimage.ubuntu.com/lubuntu/daily/current/) or [live graphic shell](http://cdimage.ubuntu.com/lubuntu/daily-live/current/) would be fine. As well as [latest stable](http://cdimage.ubuntu.com/lubuntu/releases/) ISOs.
-2. Put several of them on USB by following [this](http://www.pendrivelinux.com/boot-multiple-iso-from-usb-via-grub2-using-linux/) recipe. Though, don't rename them as this recipe suggests. Just fix `grub.cfg`. Note, that `initrd` image file name and kernel location differs from release to release. So, you need to check inside ISO whether your settings are correct!
