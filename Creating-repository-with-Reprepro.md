@@ -2,4 +2,4 @@ By following [this](http://anonscm.debian.org/gitweb/?p=mirrorer/reprepro.git;a=
 
 ##### Frequently used options:
 * -V
-Same as -vvvvv (verbose level 5).
+  Same as -vvvvv (verbose level 5).
