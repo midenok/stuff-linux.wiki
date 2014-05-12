@@ -27,7 +27,7 @@ WriteMakefile(
 fakeroot debian/rules binary
 ```
 
-#### Useful options:
+#### dh-make useful options:
 ##### -n, --native
 Create  a  native Debian packages, i.e. do not generate a .orig archive, since it will be generated when building with dpkg-buildpackage.  ...
 
