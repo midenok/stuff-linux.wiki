@@ -4,5 +4,8 @@
 ##### -n, --native
 Create  a  native Debian packages, i.e. do not generate a .orig archive, since it will be generated when building with dpkg-buildpackage.  ...
 
+##### -i, --indep
+Automatically set the package class to arch-independent binary, skipping the question.
+
 #### Links:
 * [Chapter 4. Required files under the debian directory](https://www.debian.org/doc/manuals/maint-guide/dreq.en.html)
