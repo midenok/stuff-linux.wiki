@@ -10,7 +10,22 @@ cd my-scripts-0.1
 ```
 dh_make -i -y --createorig
 ```
-1. Execute
+1. Create `Makefile.pm` with following contents:
+```
+se 5.010001;
+use ExtUtils::MakeMaker;
+
+# See lib/ExtUtils/MakeMaker.pm for details of how to influence
+# the contents of the Makefile that is written.
+WriteMakefile(
+    EXE_FILES         => [],
+);
+```
+Put your scripts (paths relative to current dir) into EXE_FILES array.
+1. Thats it! You already can build your package:
+```
+fakeroot debian/rules binary
+```
 
 #### Useful options:
 ##### -n, --native
