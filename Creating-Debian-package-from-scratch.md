@@ -4,7 +4,7 @@
 Package names must only consist of lower case letters, digits (0-9), plus (+) or minus (-) signs, and periods (.)  
 F.ex.:
 ```
-mkdir my-script-0.1
+mkdir my-scripts-0.1
 cd my-scripts-0.1
 ```
 1. Run:
