@@ -1,4 +1,5 @@
-1. Install `dh-make`
+1. Install `dh-make`;
+1. Create directory in format `<package>-<version>`;
 
 #### Useful options:
 ##### -n, --native
