@@ -13,3 +13,4 @@
 
 ##### 3. Configure new system
 1. Install following packages: mc, openssh-server
+2. Disable ipv6
