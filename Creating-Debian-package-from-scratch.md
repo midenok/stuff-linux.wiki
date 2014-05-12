@@ -1,4 +1,4 @@
-# Simplest way of creating Debian package for your scripts
+### Simplest way of creating Debian package for your scripts
 1. Install `dh-make`;
 1. Create directory in format `<package>-<version>`;
     * Debian policy manual states:
