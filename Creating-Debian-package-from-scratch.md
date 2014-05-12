@@ -19,7 +19,9 @@ use ExtUtils::MakeMaker;
 # See lib/ExtUtils/MakeMaker.pm for details of how to influence
 # the contents of the Makefile that is written.
 WriteMakefile(
-    EXE_FILES         => [],
+    NO_META => 1,
+    NO_MYMETA => 1,
+    EXE_FILES => [],
 );
 ```
     Put your scripts (paths relative to current dir) into EXE_FILES array.
