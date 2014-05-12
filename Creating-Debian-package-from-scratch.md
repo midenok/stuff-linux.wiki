@@ -2,7 +2,10 @@
 1. Create directory in format `<package>-<version>`;
     * Debian policy manual states:
 Package names must only consist of lower case letters, digits (0-9), plus (+) or minus (-) signs, and periods (.)
-
+1. Run:
+```
+dh_make -i -y --createorig
+```
 
 #### Useful options:
 ##### -n, --native
