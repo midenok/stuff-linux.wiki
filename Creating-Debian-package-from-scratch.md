@@ -10,6 +10,7 @@ cd my-scripts-0.1
 ```
 dh_make -i -y --createorig
 ```
+1. Execute
 
 #### Useful options:
 ##### -n, --native
