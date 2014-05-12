@@ -12,4 +12,4 @@
 5. Continue installation proccess. When it will ask you to unmount `/mnt` answer 'No'.
 
 ##### 3. Configure new system
-1. Install following packages: mc
+1. Install following packages: mc, openssh-server
