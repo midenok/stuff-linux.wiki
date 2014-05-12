@@ -21,7 +21,7 @@ WriteMakefile(
     EXE_FILES         => [],
 );
 ```
-Put your scripts (paths relative to current dir) into EXE_FILES array.
+    Put your scripts (paths relative to current dir) into EXE_FILES array.
 1. Thats it! You already can build your package:
 ```
 fakeroot debian/rules binary
