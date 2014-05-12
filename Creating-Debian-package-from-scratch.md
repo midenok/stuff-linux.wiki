@@ -2,6 +2,10 @@
 1. Create directory in format `<package>-<version>`;
     * Debian policy manual states:
 Package names must only consist of lower case letters, digits (0-9), plus (+) or minus (-) signs, and periods (.)
+```
+mkdir my-scripts-0.1
+cd my-scripts-0.1
+```
 1. Run:
 ```
 dh_make -i -y --createorig
