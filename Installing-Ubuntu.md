@@ -11,7 +11,7 @@
 4. Switch back to installation, repeat step for CD-ROM detect -- it should succeed!
 5. Continue installation proccess. When it will ask you to unmount `/mnt` answer 'No'.
 
-###### Recommended filesystem sizes:
+###### Recommended partition sizes (Desktop):
 * root: 2G
 * /usr: 40G
 * /var: 3.5G
