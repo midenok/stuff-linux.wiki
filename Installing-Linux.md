@@ -25,3 +25,12 @@ vm.oom_kill_allocating_task = 1
 kernel.print-fatal-signals = 1
 net.ipv6.conf.all.disable_ipv6 = 1
 ```
+
+### dhclient.conf
+```
+timeout 15;
+retry 900;
+reboot 5;
+backoff-cutoff 0;
+initial-interval 1;
+```
