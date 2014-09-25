@@ -1,0 +1,9 @@
+##### Highlight broken packages
+1. New flat package list
+2. Enter new filter by pressing **G**:
+```
+pattern(~b => Broken, ?true => Not broken)
+```
+##### Links
+* [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
+* [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
