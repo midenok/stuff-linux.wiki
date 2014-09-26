@@ -7,5 +7,6 @@ pattern(~b => Broken, ?true => Not broken)
 ##### Links
 * [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
 * [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
+
 ##### Known issues
 https://github.com/midenok/linux/issues/10
