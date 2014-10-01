@@ -68,6 +68,8 @@ zip
 ```
 ### Desktop
 ```
+firefox
+chrome
 skype
 smplayer
 vlc
@@ -81,7 +83,15 @@ wireshark
 ```
 krusader
 kompare
+knemo
+kicker-applets-kde3
 ```
+
+### KDE (old)
+```
+kicker-applets-kde3
+```
+
 ### Devel
 ```
 kdevelop
