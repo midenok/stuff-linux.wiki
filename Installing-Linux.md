@@ -17,9 +17,15 @@
 * /usr: 40G
 * /var: 3.5G
 
-## Configuration
-1. Install following packages: mc, openssh-server
+## Install packages
+```
+mc
+openssh-server
+xsel
+xclip
+```
 
+## Configuration
 ### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
