@@ -19,13 +19,17 @@
 
 ## Configuration
 1. Install following packages: mc, openssh-server
-2. [Disable ipv6](http://askubuntu.com/questions/346126/how-to-disable-ipv6-on-ubuntu)
 
 ### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
 kernel.print-fatal-signals = 1
 net.ipv6.conf.all.disable_ipv6 = 1
+
+# Disable IPv6:
+net.ipv6.conf.all.disable_ipv6 = 1
+net.ipv6.conf.default.disable_ipv6 = 1
+net.ipv6.conf.lo.disable_ipv6 = 1
 ```
 
 ### dhclient.conf
