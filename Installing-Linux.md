@@ -47,3 +47,9 @@ Defaults        env_reset,shell_noargs
 %sudo ALL=(ALL) NOPASSWD: ALL
 %admin ALL=(ALL) NOPASSWD: ALL
 ```
+
+### BASH
+```
+shopt -s histappend
+PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
+```
