@@ -27,6 +27,7 @@ update-notifier-common
 ```
 
 ## Install packages
+### Common
 ```
 ara
 ascii
@@ -64,6 +65,27 @@ unrar
 xclip
 xsel
 zip
+```
+### Desktop
+```
+skype
+smplayer
+vlc
+sim
+psi
+gimp
+wireshark
+```
+
+### Devel
+```
+kdevelop
+kdesvn
+kompare
+kscope
+Oxygen
+Komodo
+krusader
 ```
 
 ## Configuration
