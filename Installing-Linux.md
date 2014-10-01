@@ -36,3 +36,10 @@ reboot 5;
 backoff-cutoff 0;
 initial-interval 1;
 ```
+
+### sudoers
+```
+Defaults        env_reset,shell_noargs
+%sudo ALL=(ALL) NOPASSWD: ALL
+%admin ALL=(ALL) NOPASSWD: ALL
+```
