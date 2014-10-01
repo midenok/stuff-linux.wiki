@@ -77,15 +77,23 @@ gimp
 wireshark
 ```
 
+### KDE
+```
+krusader
+kompare
+```
 ### Devel
 ```
 kdevelop
 kdesvn
-kompare
 kscope
 Oxygen
 Komodo
-krusader
+```
+
+### Touchscreen
+```
+cellwriter
 ```
 
 ## Configuration
