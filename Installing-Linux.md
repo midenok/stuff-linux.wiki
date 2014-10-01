@@ -17,6 +17,15 @@
 * /usr: 40G
 * /var: 3.5G
 
+## Uninstall packages
+```
+command-not-found
+apparmor
+casper
+update-notifier
+update-notifier-common
+```
+
 ## Install packages
 ```
 mc
