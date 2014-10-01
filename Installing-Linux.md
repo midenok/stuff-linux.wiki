@@ -28,10 +28,42 @@ update-notifier-common
 
 ## Install packages
 ```
+ara
+ascii
+bc
+debsums
+diff
+dog
+file
+gnu-fdisk
+hdparm
+konwert
+less
+lftp
+locales
+locate
+makedev
 mc
+most
+nfs-kernel-server
+opebssh-server
+openssh-client
 openssh-server
-xsel
+parted
+pciutils
+rar
+resolvconf
+rsync
+screen
+smartmontools
+sudo
+tcpdump
+tofrodos
+unit
+unrar
 xclip
+xsel
+zip
 ```
 
 ## Configuration
