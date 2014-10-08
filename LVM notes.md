@@ -112,3 +112,6 @@ It seems that there is no performance degradation:
                     16 20758  26 +++++ +++ +++++ +++ 11240  93 +++++ +++ +++++ +++
     Latency              5144us    3268us     461us    5162us     145us     216us
     1.97,1.97,midenok,1,1412764146,15712M,,627,99,117401,19,59577,9,1105,98,139986,10,307.7,7,16,,,,,20758,26,+++++,+++,+++++,+++,11240,93,+++++,+++,+++++,+++,13296us,259ms,271ms,46016us,14122us,570ms,5144us,3268us,461us,5162us,145us,216us
+
+### Links
+* http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
