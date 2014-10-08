@@ -29,7 +29,7 @@ For the purpose of making snapshot of whole vg it is possible to create vg insid
     vvg0   1   0   0 wz--n- 139.73g 139.73g
 
 
-Tt seems that there is no performance degradation:
+It seems that there is no performance degradation:
 
     # iozone -s 40960 -r 4096 /dev/vg0/lv0                     
             Run began: Wed Oct  8 16:06:52 2014
