@@ -1,0 +1,114 @@
+For the purpose of making snapshot of whole vg it is possible to create vg inside lv. Does someone know any practical issues for such layered structure? Could I boot from inside inner volumes in vvg0?
+
+    # lvdisplay 
+    --- Logical volume ---
+    LV Path                /dev/vg0/lv0
+    LV Name                lv0
+    VG Name                vg0
+    LV UUID                E0cduJ-fbSA-PJBq-x4O2-pHgB-wJ2P-bq5TTP
+    LV Write Access        read/write
+    LV Creation host, time amidenkov, 2014-10-08 15:09:03 +0400
+    LV Status              available
+    # open                 0
+    LV Size                139.73 GiB
+    Current LE             35772
+    Segments               1
+    Allocation             inherit
+    Read ahead sectors     auto
+    - currently set to     256
+    Block device           252:0
+
+    # vgcreate vvg0 /dev/vg0/lv0 
+    No physical volume label read from /dev/vg0/lv0
+    Physical volume "/dev/vg0/lv0" successfully created
+    Volume group "vvg0" successfully created
+
+    # vgs
+    VG   #PV #LV #SN Attr   VSize   VFree  
+    vg0    1   1   0 wz--n- 139.73g      0 
+    vvg0   1   0   0 wz--n- 139.73g 139.73g
+
+
+Tt seems that there is no performance degradation:
+
+    # iozone -s 40960 -r 4096 /dev/vg0/lv0                     
+            Run began: Wed Oct  8 16:06:52 2014
+
+            File size set to 40960 KB
+            Record Size 4096 KB
+            Command line used: iozone -s 40960 -r 4096 /dev/vg0/lv0
+            Output is in Kbytes/sec
+            Time Resolution = 0.000001 seconds.
+            Processor cache size set to 1024 Kbytes.
+            Processor cache line size set to 32 bytes.
+            File stride size set to 17 * record size.
+                                                                random  random    bkwd   record   stride                                   
+                KB  reclen   write rewrite    read    reread    read   write    read  rewrite     read   fwrite frewrite   fread  freread
+            40960    4096  737780 1195946  1534604  1640493 1601870 1276451 1574967  1309632  1543497  1021293  1080652 1264240  1617693
+
+    # iozone -s 40960 -r 4096 /dev/vvg0/llv0
+            Run began: Wed Oct  8 16:07:03 2014
+
+            File size set to 40960 KB
+            Record Size 4096 KB
+            Command line used: iozone -s 40960 -r 4096 /dev/vvg0/llv0
+            Output is in Kbytes/sec
+            Time Resolution = 0.000001 seconds.
+            Processor cache size set to 1024 Kbytes.
+            Processor cache line size set to 32 bytes.
+            File stride size set to 17 * record size.
+                                                                random  random    bkwd   record   stride                                   
+                KB  reclen   write rewrite    read    reread    read   write    read  rewrite     read   fwrite frewrite   fread  freread
+            40960    4096  738751 1183506  1591483  1479240 1605388 1273348 1585753  1316699  1526979  1016681  1069591 1272839  1632124
+
+    # bonnie -u root -d /tmp/lv0
+    Using uid:0, gid:0.
+    Writing a byte at a time...done
+    Writing intelligently...done
+    Rewriting...done
+    Reading a byte at a time...done
+    Reading intelligently...done
+    start 'em...done...done...done...done...done...
+    Create files in sequential order...done.
+    Stat files in sequential order...done.
+    Delete files in sequential order...done.
+    Create files in random order...done.
+    Stat files in random order...done.
+    Delete files in random order...done.
+    Version  1.97       ------Sequential Output------ --Sequential Input- --Random-
+    Concurrency   1     -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+    Machine        Size K/sec %CP K/sec %CP K/sec %CP K/sec %CP K/sec %CP  /sec %CP
+    midenok    15712M   623  99 117945  19 59788   9  1104  98 140558  10 312.7   7
+    Latency             17037us     288ms     259ms   44508us   10915us     569ms
+    Version  1.97       ------Sequential Create------ --------Random Create--------
+    midenok           -Create-- --Read--- -Delete-- -Create-- --Read--- -Delete--
+                files  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+                    16 20879  27 +++++ +++ +++++ +++ 12267  91 +++++ +++ +++++ +++
+    Latency             10690us    1030us    1022us    8759us     334us     171us
+    1.97,1.97,midenok,1,1412765100,15712M,,623,99,117945,19,59788,9,1104,98,140558,10,312.7,7,16,,,,,20879,27,+++++,+++,+++++,+++,12267,91,+++++,+++,+++++,+++,17037us,288ms,259ms,44508us,10915us,569ms,10690us,1030us,1022us,8759us,334us,171us
+
+    # bonnie -u root -d /tmp/llv0
+    Using uid:0, gid:0.
+    Writing a byte at a time...done
+    Writing intelligently...done
+    Rewriting...done
+    Reading a byte at a time...done
+    Reading intelligently...done
+    start 'em...done...done...done...done...done...
+    Create files in sequential order...done.
+    Stat files in sequential order...done.
+    Delete files in sequential order...done.
+    Create files in random order...done.
+    Stat files in random order...done.
+    Delete files in random order...done.
+    Version  1.97       ------Sequential Output------ --Sequential Input- --Random-
+    Concurrency   1     -Per Chr- --Block-- -Rewrite- -Per Chr- --Block-- --Seeks--
+    Machine        Size K/sec %CP K/sec %CP K/sec %CP K/sec %CP K/sec %CP  /sec %CP
+    midenok    15712M   627  99 117401  19 59577   9  1105  98 139986  10 307.7   7
+    Latency             13296us     259ms     271ms   46016us   14122us     570ms
+    Version  1.97       ------Sequential Create------ --------Random Create--------
+    midenok           -Create-- --Read--- -Delete-- -Create-- --Read--- -Delete--
+                files  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP  /sec %CP
+                    16 20758  26 +++++ +++ +++++ +++ 11240  93 +++++ +++ +++++ +++
+    Latency              5144us    3268us     461us    5162us     145us     216us
+    1.97,1.97,midenok,1,1412764146,15712M,,627,99,117401,19,59577,9,1105,98,139986,10,307.7,7,16,,,,,20758,26,+++++,+++,+++++,+++,11240,93,+++++,+++,+++++,+++,13296us,259ms,271ms,46016us,14122us,570ms,5144us,3268us,461us,5162us,145us,216us
