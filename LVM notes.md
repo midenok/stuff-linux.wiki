@@ -116,3 +116,4 @@ It seems that there is no performance degradation:
 ### Links
 * http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
 * http://www.switchroot.com/how-to-rollback-a-lvm-volume-to-its-snapshot
+* http://serverfault.com/questions/461385/how-to-find-the-physical-volumes-that-hold-a-logical-volume-in-lvm
