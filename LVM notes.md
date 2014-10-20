@@ -148,9 +148,38 @@ Number  Start   End     Size    File system  Name  Flags
 
 # vgcreate vg1 /dev/sdc2 
   Volume group "vg1" successfully created
+
+# Reserved 42Gb for snapshot volume
+# lvcreate -L180g vg1 -n lv0
+  Logical volume "lv0" created
+
+# vgs vg1
+  VG   #PV #LV #SN Attr   VSize   VFree 
+  vg1    1   1   0 wz--n- 222.59g 42.59g
+
+# pvcreate /dev/vg1/lv0 
+  Physical volume "/dev/vg1/lv0" successfully created
+
+# vgcreate vvg1 /dev/vg1/lv0
+  Volume group "vvg1" successfully created
+
+# lvcreate -l512 vvg1 -n root
+  Logical volume "root" created
+
+# lvcreate -l3072 vvg1 -n var
+  Logical volume "var" created
+
+# lvcreate -l10240 vvg1 -n usr
+  Logical volume "usr" created
+
+# vgname=vvg1; lvname=home; lvcreate -l$(vgdisplay -c $vgname| perl -anF: -e'print $F[15]') $vgname -n $lvname
 ```
 
-
+#### Create LV that will use all free space
+```
+# vgname=vg1; lvname=lv0; lvcreate -l$(vgdisplay -c $vgname| perl -anF: -e'print $F[15]') $vgname -n $lvname
+  Logical volume "lv0" created
+```
 ### Links
 * http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
 * http://www.switchroot.com/how-to-rollback-a-lvm-volume-to-its-snapshot
