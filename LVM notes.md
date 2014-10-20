@@ -114,6 +114,8 @@ It seems that there is no performance degradation:
     1.97,1.97,midenok,1,1412764146,15712M,,627,99,117401,19,59577,9,1105,98,139986,10,307.7,7,16,,,,,20758,26,+++++,+++,+++++,+++,11240,93,+++++,+++,+++++,+++,13296us,259ms,271ms,46016us,14122us,570ms,5144us,3268us,461us,5162us,145us,216us
 
 ### Setup OS disk
+
+```
 # parted /dev/sdc
 GNU Parted 2.3
 Using /dev/sdc
@@ -146,7 +148,7 @@ Number  Start   End     Size    File system  Name  Flags
 
 # vgcreate vg1 /dev/sdc2 
   Volume group "vg1" successfully created
-
+```
 
 
 ### Links
