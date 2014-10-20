@@ -113,6 +113,42 @@ It seems that there is no performance degradation:
     Latency              5144us    3268us     461us    5162us     145us     216us
     1.97,1.97,midenok,1,1412764146,15712M,,627,99,117401,19,59577,9,1105,98,139986,10,307.7,7,16,,,,,20758,26,+++++,+++,+++++,+++,11240,93,+++++,+++,+++++,+++,13296us,259ms,271ms,46016us,14122us,570ms,5144us,3268us,461us,5162us,145us,216us
 
+### Setup OS disk
+# parted /dev/sdc
+GNU Parted 2.3
+Using /dev/sdc
+Welcome to GNU Parted! Type 'help' to view a list of commands.
+(parted) mkpart
+Partition name?  []?                                                      
+File system type?  [ext2]? fat32
+Start? 0cyl                                                               
+End? 127cyl
+(parted) mkpart                                                           
+Partition name?  []?                                                      
+File system type?  [ext2]?                                                
+Start? 127cyl
+End? 29186cyl
+...
+(parted) p free                                                           
+Model: ATA KINGSTON SV300S3 (scsi)
+Disk /dev/sdc: 240GB
+Sector size (logical/physical): 512B/512B
+Partition Table: gpt
+
+Number  Start   End     Size    File system  Name  Flags
+        17.4kB  1049kB  1031kB  Free Space
+ 1      1049kB  1044MB  1043MB
+ 2      1044MB  240GB   239GB
+        240GB   240GB   598kB   Free Space
+
+# pvcreate /dev/sdc2 
+  Physical volume "/dev/sdc2" successfully created
+
+# vgcreate vg1 /dev/sdc2 
+  Volume group "vg1" successfully created
+
+
+
 ### Links
 * http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
 * http://www.switchroot.com/how-to-rollback-a-lvm-volume-to-its-snapshot
