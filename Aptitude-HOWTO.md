@@ -8,6 +8,10 @@ pattern(~b => Broken, ?true => Not broken)
 ```
 pattern(!~Autopic => Absent, ~b => Broken, ?true => Not broken)
 ```
+##### Backup package selections
+```
+cp /var/lib/aptitude/pkgstates /var/lib/aptitude/pkgstates.bak
+```
 ##### Links
 * [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
 * [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
