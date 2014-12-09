@@ -12,6 +12,10 @@ pattern(!~Autopic => Absent, ~b => Broken, ?true => Not broken)
 ```
 cp /var/lib/aptitude/pkgstates /var/lib/aptitude/pkgstates.bak
 ```
+##### Download only mode
+```
+aptitude -d
+```
 ##### Links
 * [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
 * [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
