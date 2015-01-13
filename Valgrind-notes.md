@@ -9,7 +9,7 @@ valgrind \
 ```
 * Reachable blocks (those to which a pointer was found) are not shown.                            
 To see them, rerun with: `--leak-check=full --show-reachable=yes`
-* Use `--undef-value-errors=no` to disable conditional jump and other undef value usage display
+* Use `--undef-value-errors=no` to disable conditional jump and other undef value usage display.
 
 #### Memory corruption check
 ```
@@ -18,7 +18,7 @@ valgrind \
     --track-origins=yes \
     "$@"
 ```
-* Use `--track-origins=yes` to see where uninitialised values come from
+* Use `--track-origins=yes` to see where uninitialised values come from.
 
 
 #### Suppressions example
