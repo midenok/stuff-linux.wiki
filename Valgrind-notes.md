@@ -7,8 +7,9 @@ valgrind \
     --track-origins=no \
     "$@"
 ```
-_Reachable blocks (those to which a pointer was found) are not shown.                            
-To see them, rerun with: `--leak-check=full --show-reachable=yes`_
+* Reachable blocks (those to which a pointer was found) are not shown.                            
+To see them, rerun with: `--leak-check=full --show-reachable=yes`
+* Use `--undef-value-errors=no` to disable conditional jump and other undef value usage display
 
 #### Memory corruption check
 ```
@@ -17,7 +18,7 @@ valgrind \
     --track-origins=yes \
     "$@"
 ```
-_Use `--track-origins=yes` to see where uninitialised values come from_
+* Use `--track-origins=yes` to see where uninitialised values come from
 
 
 #### Suppressions example
@@ -29,4 +30,4 @@ _Use `--track-origins=yes` to see where uninitialised values come from_
    fun:OCIEnvCreate                                                                                      
 }
 ```
-_Use `--demangle=no` to get mangled names (suppressions doesn't work with demangled names)._
+* Use `--demangle=no` to get mangled names (suppressions doesn't work with demangled names).
