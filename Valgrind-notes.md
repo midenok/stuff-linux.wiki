@@ -18,3 +18,15 @@ valgrind \
     "$@"
 ```
 _Use `--track-origins=yes` to see where uninitialised values come from_
+
+
+#### Suppressions example
+```
+{                                                                                                        
+   <1>                                                                                                   
+   Memcheck:Leak                                                                                         
+   ...                                                                                                   
+   fun:OCIEnvCreate                                                                                      
+}
+```
+_Use `--demangle=no` to get mangled names (suppressions doesn't work with demangled names)._
