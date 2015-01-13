@@ -15,3 +15,4 @@ valgrind \
     --track-origins=yes \
     "$@"
 ```
+* Use --track-origins=yes to see where uninitialised values come from
