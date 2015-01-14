@@ -32,5 +32,13 @@ valgrind \
    ...                                                                                                   
    fun:OCIEnvCreate                                                                                      
 }
+
+{                                                                                                        
+   <2>                                                                                                   
+   Memcheck:Cond                                                                                         
+   ...                                                                                                   
+   fun:OCIEnvCreate                                                                                      
+}
 ```
 * Use `--demangle=no` to get mangled names (suppressions doesn't work with demangled names).
+[Suppressions format manual](http://valgrind.org/docs/manual/mc-manual.html#mc-manual.suppfiles)
