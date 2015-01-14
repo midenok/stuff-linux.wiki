@@ -2,7 +2,7 @@
 ```
 valgrind \
     --undef-value-errors=no \
-    --log-file=valgrind.log \
+    --log-file=leaks.log \
     --num-callers=30 \
     --leak-check=full \
     --track-origins=no \
@@ -17,6 +17,8 @@ To see them, rerun with: `--leak-check=full --show-reachable=yes`
 valgrind \
     --leak-check=no \
     --track-origins=yes \
+    --log-file=corruptions.log \
+    --num-callers=30 \
     "$@"
 ```
 * Use `--track-origins=yes` to see where uninitialised values come from.
