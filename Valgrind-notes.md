@@ -1,6 +1,7 @@
 #### Leak check
 ```
 valgrind \
+    --undef-value-errors=no \
     --log-file=valgrind.log \
     --num-callers=30 \
     --leak-check=full \
