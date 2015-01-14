@@ -21,7 +21,7 @@ valgrind \
     --num-callers=30 \
     "$@"
 ```
-* Use `--track-origins=yes` to see where uninitialised values come from.
+* Use `--track-origins=yes` to see where uninitialised values come from. `--track-origins` is slow. First time run slow tests without it.
 
 
 #### Suppressions example
