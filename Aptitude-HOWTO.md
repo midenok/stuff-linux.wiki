@@ -8,6 +8,10 @@ pattern(~b => Broken, ?true => Not broken)
 ```
 pattern(!~Autopic => Absent, ~b => Broken, ?true => Not broken)
 ```
+##### Highlight installed packages which should be upgraded to specific version
+```
+pattern(~U !~o ~V<version>)
+```
 ##### Backup package selections
 ```
 cp /var/lib/aptitude/pkgstates /var/lib/aptitude/pkgstates.bak
