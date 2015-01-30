@@ -180,6 +180,23 @@ Number  Start   End     Size    File system  Name  Flags
 # vgname=vg1; lvname=lv0; lvcreate -l$(vgdisplay -c $vgname| perl -anF: -e'print $F[15]') $vgname -n $lvname
   Logical volume "lv0" created
 ```
+
+#### Create snapshot of LV0
+Better boot into different (not on LV0) OS first.
+```
+# lvcreate -l<size> -s /dev/vg1/lv0 -n lv1
+```
+#### Merge snapshot
+Can be issued from LV1 OS but will apply on next reboot.
+```
+# lvconvert --merge /dev/vg1/lv1
+```
+#### Rollback snapshot
+Boot into different OS first.
+```
+# vgremove -f /dev/vvg1 # Make sure vvg1 is INSIDE lv1
+# lvremove -f /dev/vg1/lv1
+```
 ### Links
 * http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
 * http://www.switchroot.com/how-to-rollback-a-lvm-volume-to-its-snapshot
