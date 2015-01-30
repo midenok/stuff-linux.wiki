@@ -194,7 +194,7 @@ Can be issued from LV1 OS but will apply on next reboot.
 #### Rollback snapshot
 Boot into different OS first.
 ```
-# vgremove -f /dev/vvg1 # Make sure vvg1 is INSIDE lv1
+# vgremove -f /dev/vvg1 # Make sure vvg1 is INSIDE lv1!
 # lvremove -f /dev/vg1/lv1
 ```
 ### Links
