@@ -142,6 +142,5 @@ PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 ```
 
 ## Configuration tips
-### It is highly recommended to limit Chrome memory usage
-
+* It is highly recommended to limit Chrome memory usage
 http://coldattic.info/shvedsky/pro/blogs/a-foo-walks-into-a-bar/posts/40
