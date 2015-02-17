@@ -107,6 +107,11 @@ cellwriter
 ```
 
 ## Configuration
+### motd
+```
+Hello!
+```
+
 ### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
