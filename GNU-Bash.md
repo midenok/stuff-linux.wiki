@@ -1,3 +1,3 @@
-Sync history between processes (on each interactive command).
-Bell after long interactive commands and show execution time.
-Show non-zero error code in command prompt.
+* Sync history between processes (on each interactive command).
+* Bell after long interactive commands and show execution time.
+* Show non-zero error code in command prompt.
