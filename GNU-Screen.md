@@ -6,6 +6,6 @@ Tune with tack for F-keys to make easy shortcuts for screen ([How-to](https://gi
 
 1. Disable Global Shortcuts
 
-    Special Application Settings -> Appearance & Fixes -> Ignore Global Shortcuts -> Force & Yes
+    Special Application Settings -> Appearance & Fixes -> Ignore Global Shortcuts -> Force & Yes ([look](http://unix.stackexchange.com/questions/77980/suspending-the-global-kdex-windows-keyboard-shortcuts-while-specific-applicatio)
 
 2. 
