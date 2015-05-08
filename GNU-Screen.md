@@ -2,6 +2,8 @@
 
 Tune with tack for F-keys to make easy shortcuts for screen ([How-to](https://github.com/midenok/linux/tree/master/screen))
 
+[SuperUser question](http://superuser.com/posts/899192/edit)
+
 #### Configuring Konsole
 
 1. Disable Global Shortcuts
