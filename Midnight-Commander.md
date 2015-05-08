@@ -1,1 +1,1 @@
-#### [Hotkeys](http://www.softpanorama.org/OFM/MC/mcedit.shtml#Hotkeys)
+#### [Internal editor hotkeys](http://www.softpanorama.org/OFM/MC/mcedit.shtml#Hotkeys)
