@@ -8,4 +8,4 @@ Tune with tack for F-keys to make easy shortcuts for screen ([How-to](https://gi
 
     Special Application Settings -> Appearance & Fixes -> Ignore Global Shortcuts -> Force & Yes ([look](http://unix.stackexchange.com/questions/77980/suspending-the-global-kdex-windows-keyboard-shortcuts-while-specific-applicatio))
 
-2. 
+2. Select "XFree 4" keyboard in Profile (Default)
