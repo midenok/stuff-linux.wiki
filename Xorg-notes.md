@@ -6,7 +6,7 @@ Keyboard repeaters:
 
 * xdotool (cmd ui)
 * xvkbd (cmd & graphical ui)
-* xmacro
+* xmacro (also listens for recording sequences)
 
 Keyboard listeners:
 
