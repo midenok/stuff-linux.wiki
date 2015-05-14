@@ -4,8 +4,8 @@
 
 Keyboard repeaters:
 
-* xdotool
-* xvkbd
+* xdotool (cmd ui)
+* xvkbd (cmd & graphical ui)
 * xmacro
 
 Keyboard listeners:
