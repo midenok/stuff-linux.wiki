@@ -32,3 +32,5 @@ Changing Xorg settings at runtime:
 
 * xrandr
 * xset
+* xinput
+
