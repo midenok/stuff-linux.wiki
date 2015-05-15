@@ -34,3 +34,12 @@ Changing Xorg settings at runtime:
 * xset
 * xinput
 
+#### Configuration tips
+##### Disable Ctrl + Alt + Fx switching to console
+```
+Section "ServerFlags"
+    Option "DontVTSwitch" "true"
+EndSection
+```
+
+
