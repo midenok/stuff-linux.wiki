@@ -19,7 +19,7 @@ Low level listeners:
 
 xdotool [problem](http://askubuntu.com/questions/455762/xbindkeys-wont-work-properly): will not replay keys if they are already pressed.
 
-Getting info about resources, settings, events, etc:
+Getting/setting info about resources, settings, events, etc:
 
 * xwininfo
 * xev
@@ -27,6 +27,10 @@ Getting info about resources, settings, events, etc:
 * xprop
 * xrdb
 * editres
+* xlsatoms
+* xlsfonts
+* xlsclients
+* setxkbmap
 
 Changing Xorg settings at runtime:
 
