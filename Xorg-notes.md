@@ -18,3 +18,14 @@ Low level listeners:
 * evrouter
 
 xdotool [problem](http://askubuntu.com/questions/455762/xbindkeys-wont-work-properly): will not replay keys if they are already pressed.
+
+Getting info about resources and settings:
+
+* xwininfo
+* xev
+* xdpyinfo
+* xprop
+
+Changing Xorg settings at runtime:
+
+*
