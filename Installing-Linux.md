@@ -107,12 +107,12 @@ cellwriter
 ```
 
 ## Configuration
-### motd
+##### motd
 ```
 Hello!
 ```
 
-### sysctl.conf
+##### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
 kernel.print-fatal-signals = 1
@@ -124,7 +124,7 @@ net.ipv6.conf.default.disable_ipv6 = 1
 net.ipv6.conf.lo.disable_ipv6 = 1
 ```
 
-### dhclient.conf
+##### dhclient.conf
 ```
 timeout 15;
 retry 900;
@@ -133,18 +133,24 @@ backoff-cutoff 0;
 initial-interval 1;
 ```
 
-### sudoers
+##### sudoers
 ```
 Defaults        env_reset,shell_noargs
 %sudo ALL=(ALL) NOPASSWD: ALL
 %admin ALL=(ALL) NOPASSWD: ALL
 ```
 
-### BASH
+##### BASH
 ```
 shopt -s histappend
 PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 ```
+
+##### /etc/initramfs-tools/update-initramfs.conf
+```
+update_initramfs=no
+```
+
 
 ## Configuration tips
 * It is highly recommended to limit Chrome memory usage
