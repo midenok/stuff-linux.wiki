@@ -155,11 +155,46 @@ update_initramfs=no
 ```
 update-alternatives \
     --install /usr/bin/ua \
-        update-alternatives \
+        ua \
         /usr/bin/update-alternatives 10 \
     --slave /usr/share/man/man8/ua.8.gz \
-        update-alternatives.8 \
+        ua.8 \
         /usr/share/man/man8/update-alternatives.8.gz
+```
+
+##### alias for parallel-ssh
+```
+update-alternatives \
+    --install /usr/bin/pssh \
+        pssh \
+        /usr/bin/parallel-ssh 10 \
+    --slave /usr/share/man/man1/pssh.1.gz \
+        pssh.1 \
+        /usr/share/man/man1/parallel-ssh.1.gz \
+    --slave /usr/bin/pscp \
+        pscp \
+        /usr/bin/parallel-scp \
+    --slave /usr/share/man/man1/pscp.1.gz \
+        pscp.1 \
+        /usr/share/man/man1/parallel-scp.1.gz \
+    --slave /usr/bin/prsync \
+        prsync \
+        /usr/bin/parallel-rsync \
+    --slave /usr/share/man/man1/prsync.1.gz \
+        prsync.1 \
+        /usr/share/man/man1/parallel-rsync.1.gz \
+    --slave /usr/bin/pslurp \
+        pslurp \
+        /usr/bin/parallel-slurp \
+    --slave /usr/share/man/man1/pslurp.1.gz \
+        pslurp.1 \
+        /usr/share/man/man1/parallel-slurp.1.gz \
+    --slave /usr/bin/pnuke \
+        pnuke \
+        /usr/bin/parallel-nuke \
+    --slave /usr/share/man/man1/pnuke.1.gz \
+        pnuke.1 \
+        /usr/share/man/man1/parallel-nuke.1.gz
 ```
 
 ## Configuration tips
