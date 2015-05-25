@@ -151,6 +151,10 @@ PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 update_initramfs=no
 ```
 
+##### alias for update-alternatives
+```
+update-alternatives --install /usr/bin/ua update-alternatives /usr/bin/update-alternatives 10 --slave /usr/share/man/man8/ua.8.gz update-alternatives.8 /usr/share/man/man8/update-alternatives.8.gz
+```
 
 ## Configuration tips
 * It is highly recommended to limit Chrome memory usage
