@@ -151,6 +151,16 @@ PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 update_initramfs=no
 ```
 
+##### /etc/environment
+```
+LVM_SUPPRESS_FD_WARNINGS=1
+```
+
+#### /root/.aptitude/config
+```
+aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
+```
+
 ##### alias for update-alternatives
 ```
 update-alternatives \
