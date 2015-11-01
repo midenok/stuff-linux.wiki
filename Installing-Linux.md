@@ -159,7 +159,10 @@ update_initramfs=no
 
 ##### /etc/environment
 ```
+# Suppress 'File descriptor leaked ...' spam
 LVM_SUPPRESS_FD_WARNINGS=1
+# Faster QT drawing (also install kde-config-qt-graphicssystem?)
+QT_GRAPHICSSYSTEM=native
 ```
 
 #### /root/.aptitude/config
