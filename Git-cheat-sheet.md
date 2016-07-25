@@ -68,11 +68,11 @@ git remote rm repo-A-branch
 ```
 
 ### Links
-[Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
-[Tour](http://cworth.org/hgbook-git/tour/)  
-[Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
-[Moving Files from one Git Repository to Another, Preserving History](http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/)
-[Changing a commit message](https://help.github.com/articles/changing-a-commit-message/)
+* [Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
+* [Tour](http://cworth.org/hgbook-git/tour/)  
+* [Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
+* [Moving Files from one Git Repository to Another, Preserving History](http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/)
+* [Changing a commit message](https://help.github.com/articles/changing-a-commit-message/)
 
 #### About merge strategies
 - http://stackoverflow.com/questions/14243397/what-are-gits-merge-strategies
