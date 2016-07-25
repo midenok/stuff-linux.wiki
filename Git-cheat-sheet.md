@@ -46,10 +46,32 @@ Stage changes for commit.
 
 "reset" copies the old head to .git/ORIG_HEAD; redo the commit by starting with its log message. If you do not need to edit the message further, you can give -C option instead.
 
+#### Moving Files from one Git Repository to Another, Preserving History
+##### Get files ready for the move:
+```
+git clone <git repository A url>
+cd <git repository A directory>
+git remote rm origin
+git filter-branch --subdirectory-filter <directory 1> -- --all
+mkdir <directory 1>
+mv * <directory 1>
+git add .
+git commit
+```
+##### Merge files into new repository:
+```
+git clone <git repository B url>
+cd <git repository B directory>
+git remote add repo-A-branch <git repository A directory>
+git pull repo-A-branch master
+git remote rm repo-A-branch
+```
+
 ### Links
 [Cheat sheet](http://byte.kde.org/~zrusin/git/git-cheat-sheet-medium.png)  
 [Tour](http://cworth.org/hgbook-git/tour/)  
 [Git doesn't store file timestamps](http://stackoverflow.com/questions/1964470/whats-the-equivalent-of-use-commit-times-for-git/5531813#5531813)
+[Moving Files from one Git Repository to Another, Preserving History](http://gbayer.com/development/moving-files-from-one-git-repository-to-another-preserving-history/)
 
 #### About merge strategies
 - http://stackoverflow.com/questions/14243397/what-are-gits-merge-strategies
