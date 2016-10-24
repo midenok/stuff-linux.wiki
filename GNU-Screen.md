@@ -46,7 +46,9 @@ Alt:
 ^[[1;3D    (kLFT3)
 ^[[1;3C    (kRIT3)
 ```
+These are unknown capabilities to `tic`:
 ```
 kHOM5=\E[1;5H, kEND5=\E[1;5F, kPRV5=\E[5;5~, kNXT5=\E[6;5~, kLFT5=\E[1;5D, kRIT5=\E[1;5C, kUP5=\E[1;5A, kDN5=\E[1;5B,
 kHOM3=\E[1;3H, kEND3=\E[1;3F, kPRV3=\E[5;3~, kNXT3=\E[6;3~, kLFT3=\E[1;3D, kRIT3=\E[1;3C, kUP3=\E[1;3A, kDN3=\E[1;3B,
 ```
+How `tack` displays them for `xterm`?
