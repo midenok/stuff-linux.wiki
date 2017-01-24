@@ -86,11 +86,11 @@ wireshark
 ```
 krusader
 kompare
+kdiff3
 knemo
-kicker-applets-kde3
 ```
 
-### KDE (old)
+#### KDE (old)
 ```
 kicker-applets-kde3
 ```
