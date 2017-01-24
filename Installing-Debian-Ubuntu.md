@@ -33,8 +33,7 @@ ara
 ascii
 bc
 debsums
-diff
-dog
+diffutils
 file
 gnu-fdisk
 hdparm
@@ -47,7 +46,6 @@ makedev
 mc
 most
 nfs-kernel-server
-opebssh-server
 openssh-client
 openssh-server
 parted
@@ -65,6 +63,10 @@ unrar
 xclip
 xsel
 zip
+```
+### R.I.P.
+```
+dog
 ```
 ### Desktop
 ```
