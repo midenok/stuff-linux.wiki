@@ -119,7 +119,6 @@ Hello!
 ```
 vm.oom_kill_allocating_task = 1
 kernel.print-fatal-signals = 1
-net.ipv6.conf.all.disable_ipv6 = 1
 
 # Disable IPv6:
 net.ipv6.conf.all.disable_ipv6 = 1
