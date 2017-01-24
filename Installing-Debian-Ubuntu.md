@@ -115,6 +115,15 @@ cellwriter
 Hello!
 ```
 
+##### remove login distractors
+```bash
+d=/etc/update-motd.d
+for f in 00-header 10-help-text 91-release-upgrade
+do
+    dpkg-divert --divert "$d/#$f" --rename $d/$f
+done
+```
+
 ##### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
