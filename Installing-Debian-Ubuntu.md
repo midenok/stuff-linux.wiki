@@ -199,9 +199,9 @@ update-alternatives \
     --install /usr/bin/ua \
         ua \
         /usr/bin/update-alternatives 10 \
-    --slave /usr/share/man/man8/ua.8.gz \
-        ua.8 \
-        /usr/share/man/man8/update-alternatives.8.gz
+    --slave /usr/share/man/man1/ua.1.gz \
+        ua.1 \
+        /usr/share/man/man1/update-alternatives.1.gz
 ```
 
 ##### alias for parallel-ssh
