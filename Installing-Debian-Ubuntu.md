@@ -208,12 +208,12 @@ update-alternatives \
 #### alias for systemctl
 ```
 update-alternatives \
-    --install /bin/systemctl \
+    --install /bin/sctl \
         sctl \
-        /usr/bin/sctl 10 \
-    --slave /usr/share/man/man1/systemctl.1.gz \
+        /bin/systemctl 10 \
+    --slave /usr/share/man/man1/sctl.1.gz \
         sctl.1 \
-        /usr/share/man/man1/sctl.1.gz
+        /usr/share/man/man1/systemctl.1.gz
 ```
 
 ##### in `/etc/bash.bashrc`:
