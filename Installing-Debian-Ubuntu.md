@@ -193,7 +193,8 @@ XDG_PUBLICSHARE_DIR="$HOME/Public"
 XDG_TEMPLATES_DIR="$HOME/.Templates"
 XDG_VIDEOS_DIR="$HOME/Videos"
 ```
-##### alias for update-alternatives
+
+#### alias for update-alternatives
 ```
 update-alternatives \
     --install /usr/bin/ua \
@@ -202,6 +203,30 @@ update-alternatives \
     --slave /usr/share/man/man1/ua.1.gz \
         ua.1 \
         /usr/share/man/man1/update-alternatives.1.gz
+```
+
+#### alias for systemctl
+```
+update-alternatives \
+    --install /bin/systemctl \
+        sctl \
+        /usr/bin/sctl 10 \
+    --slave /usr/share/man/man1/systemctl.1.gz \
+        sctl.1 \
+        /usr/share/man/man1/sctl.1.gz
+```
+
+##### in `/etc/bash.bashrc`:
+```
+alias start='systemctl start'
+alias stop='systemctl stop'
+alias reload='systemctl reload'
+alias restart='systemctl restart'
+alias usctl='systemctl --user'
+alias ustart='systemctl --user start'
+alias ustop='systemctl --user stop'
+alias ureload='systemctl --user reload'
+alias urestart='systemctl --user restart'
 ```
 
 ##### alias for parallel-ssh
