@@ -49,6 +49,7 @@ nfs-kernel-server
 openssh-client
 openssh-server
 parted
+patchutils
 pciutils
 rar
 resolvconf
