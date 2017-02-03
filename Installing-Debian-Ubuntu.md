@@ -61,6 +61,7 @@ tcpdump
 tofrodos
 unit
 unrar
+whois
 xclip
 xsel
 zip
