@@ -9,3 +9,22 @@ extract_audio "Howl's_Moving_Castle_(2004)_[1280x720,HDTV,x264,DTS].mkv" jpn -s 
 Extract japanese audiotrack from 10-th minute for 120 seconds and put it into out2.mp3.
 
 [Download](https://raw.github.com/midenok/linux/master/scripts/extract-audio)
+
+### split-audio
+Install:
+```
+add-apt-repository -y ppa:flacon
+apt-get update
+aptitude install -r flacon
+```
+Install everything from [here](https://wiki.archlinux.org/index.php/CUE_Splitting)
+
+```bash
+split-audio()
+{
+    cue=${1%.*}.cue
+    dst=${2:-mp3}
+    mkdir -p "$dst"
+    shnsplit -f "$cue" -t "%n %t" "$1" -d "$dst" -o 'cust ext=mp3 lame --quiet -m s --preset insane - %f'
+}
+```
