@@ -20,6 +20,19 @@ But no worries! There's a simple solution. Rather than using strings, use readel
     <19219>   DW_AT_comp_dir    : (indirect string, offset: 0x1914): ./debian/build/deb/gio
 ```
 ```
+(kde)root@dull:/home/midenok# readelf -w /usr/lib/debug/.build-id/dc/4a4c9d8e779072092699ea4709ea409127a561.debug|grep DW_AT_comp_dir|head
+    <16>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <2528e>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <6e981>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <c0fc7>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <107b36>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <13c12c>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <1776f0>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <1ae722>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <1df5ae>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+    <2228e9>   DW_AT_comp_dir    : (indirect string, offset: 0x21abe): ./src/corelib
+```
+```
 (kde)root@dull:/home/midenok# head .gdbinit 
 set substitute-path ./debian/build/deb /usr/src/glib2.0-2.54.1
 set substitute-path ./src /usr/src/qtbase-opensource-src-5.9.1+dfsg/src
