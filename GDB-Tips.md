@@ -1,4 +1,4 @@
-### substitute-path when using separate debug symbols
+### `substitute-path` when using separate debug symbols
 
 [Source:](https://grep.be/blog/en/computer/code/gdb_substitute_path/)
 
