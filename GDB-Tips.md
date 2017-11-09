@@ -19,3 +19,8 @@ But no worries! There's a simple solution. Rather than using strings, use readel
     <16b47>   DW_AT_comp_dir    : (indirect string, offset: 0x1914): ./debian/build/deb/gio
     <19219>   DW_AT_comp_dir    : (indirect string, offset: 0x1914): ./debian/build/deb/gio
 ```
+```
+(kde)root@dull:/home/midenok# head .gdbinit 
+set substitute-path ./debian/build/deb /usr/src/glib2.0-2.54.1
+set substitute-path ./src /usr/src/qtbase-opensource-src-5.9.1+dfsg/src
+```
