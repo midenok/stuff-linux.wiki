@@ -265,6 +265,11 @@ update-alternatives \
         pnuke.1 \
         /usr/share/man/man1/parallel-nuke.1.gz
 ```
+##### Silent debconf
+```
+dpkg-reconfigure debcof
+```
+Choose **critical**.
 
 ## Configuration tips
 * It is highly recommended to limit Chrome memory usage
