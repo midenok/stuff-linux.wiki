@@ -28,3 +28,24 @@ split-audio()
     shnsplit -f "$cue" -t "%n %t" "$1" -d "$dst" -o 'cust ext=mp3 lame --quiet -m s --preset insane - %f'
 }
 ```
+
+### Uninstall from `apt/history.log`
+[Source](https://unix.stackexchange.com/a/117469/87248)
+```awk
+date=2014-02-26
+awk '$1=="Start-Date:" && $2=="'"$date"'" && got_date="yes" {}
+  got_date=="yes" && $1=="Install:" && got_date="no" {
+    for(i=2; i<=NF; i++) {
+      if( $i !~ /,|\)/ && $(i+2) !~ /^automatic\)/ ) print $i } }' \
+  /var/log/apt/history.log |
+  xargs sudo apt-get -s remove
+```
+```awk
+date=2014-02-26
+awk '$1=="Start-Date:" && $2=="'"$date"'" && got_date="yes" {}
+  got_date=="yes" && $1=="Install:" && got_date="no" {
+    for(i=2; i<=NF; i++) {
+      if( $i !~ /,|\)/ ) print $i } }' \
+  /var/log/apt/history.log |
+  xargs sudo apt-get -s remove
+```
