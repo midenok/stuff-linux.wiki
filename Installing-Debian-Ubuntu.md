@@ -38,7 +38,6 @@ bc
 debsums
 diffutils
 file
-gnu-fdisk
 hdparm
 konwert
 less
@@ -62,7 +61,6 @@ smartmontools
 sudo
 tcpdump
 tofrodos
-unit
 unrar
 whois
 xclip
@@ -72,6 +70,7 @@ zip
 #### R.I.P.
 ```
 dog
+gnu-fdisk
 unit
 ```
 ### Desktop
