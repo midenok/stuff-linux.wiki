@@ -26,7 +26,7 @@ aptitude -d
 aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
 ```
 ##### Links
-* [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
+* [Customizing the Package List](https://www.debian.org/doc/manuals/aptitude/ch02s05s01.en.html)
 * [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
 
 ##### Known issues
