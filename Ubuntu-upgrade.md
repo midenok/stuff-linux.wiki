@@ -19,3 +19,6 @@ do-release-upgrade -f DistUpgradeViewNonInteractive
 /etc/update-manager/release-upgrades
 #### Log
 /var/log/dist-upgrade
+#### Other
+/etc/lsb-release
+`do-release-upgrade` highly depends on this file. Make sure it exists, otherwise fix by reinstalling `base-files`.
