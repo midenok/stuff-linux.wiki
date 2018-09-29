@@ -25,6 +25,8 @@ casper
 update-notifier
 update-notifier-common
 ubuntu-advantage-tools
+whoopsie
+libwhoopsie
 ```
 
 ## Install packages
