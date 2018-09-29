@@ -122,7 +122,7 @@ Hello!
 ##### remove login distractors
 ```bash
 d=/etc/update-motd.d
-for f in 00-header 10-help-text 91-release-upgrade
+for f in 00-header 10-help-text 50-motd-news 91-release-upgrade
 do
     dpkg-divert --divert "$d/#$f" --rename $d/$f
 done
