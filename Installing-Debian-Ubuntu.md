@@ -25,7 +25,6 @@ casper
 update-notifier
 update-notifier-common
 ubuntu-advantage-tools
-ubuntu-minimal
 ```
 
 ## Install packages
