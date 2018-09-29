@@ -21,6 +21,7 @@
 ```
 command-not-found
 apparmor
+appstream
 casper
 update-notifier
 update-notifier-common
