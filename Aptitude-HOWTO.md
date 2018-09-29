@@ -20,6 +20,11 @@ cp /var/lib/aptitude/pkgstates /var/lib/aptitude/pkgstates.bak
 ```
 aptitude -d
 ```
+##### Config
+[Costs in the interactive dependency resolver](https://www.debian.org/doc/manuals/aptitude/ch02s03s04.en.html)
+```
+aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
+```
 ##### Links
 * [Customizing the Package List](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s04s01.html)
 * [Search Term Reference](http://algebraicthunk.net/~dburrows/projects/aptitude/doc/en/ch02s03s05.html)
