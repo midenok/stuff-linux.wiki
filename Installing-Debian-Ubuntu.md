@@ -116,12 +116,11 @@ cellwriter
 
 ## Configuration
 ### Base system
-##### motd
+#### motd
 ```
 Hello!
 ```
-
-##### remove login distractors
+#### remove login distractors
 ```bash
 d=/etc/update-motd.d
 for f in 00-header 10-help-text 50-motd-news 91-release-upgrade
@@ -130,7 +129,7 @@ do
 done
 ```
 
-##### sysctl.conf
+#### sysctl.conf
 ```
 vm.oom_kill_allocating_task = 1
 kernel.print-fatal-signals = 1
@@ -141,13 +140,13 @@ net.ipv6.conf.default.disable_ipv6 = 1
 net.ipv6.conf.lo.disable_ipv6 = 1
 ```
 
-##### limits.conf
+#### limits.conf
 Disable core generation:
 ```
 *               soft    core            0
 ```
 
-##### dhclient.conf
+#### dhclient.conf
 ```
 timeout 15;
 retry 900;
@@ -155,45 +154,29 @@ reboot 5;
 backoff-cutoff 0;
 initial-interval 1;
 ```
-
-##### sudoers
+#### sudoers
 ```
 Defaults        env_reset,shell_noargs
 %sudo ALL=(ALL) NOPASSWD: ALL
 %admin ALL=(ALL) NOPASSWD: ALL
 ```
-##### BASH
-```
-shopt -s histappend
-PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
-```
-
-##### /etc/initramfs-tools/update-initramfs.conf
+#### /etc/initramfs-tools/update-initramfs.conf
 ```
 update_initramfs=no
 ```
 You will have to enable this back when you really want to update initramfs, because command-line won't work neither.
 
-##### Silent debconf
+#### Silent debconf
 ```
 dpkg-reconfigure debcof
 ```
 Choose **critical**.
-
-### Xorg
-#### `~/.config/user-dirs.dirs` and `/etc/xdg/user-dirs.defaults`
-Replace this with something meaningful:
+### Shell
+#### BASH
 ```
-XDG_DESKTOP_DIR="$HOME/Desktop"
-XDG_DOCUMENTS_DIR="$HOME/Documents"
-XDG_DOWNLOAD_DIR="$HOME/Downloads"
-XDG_MUSIC_DIR="$HOME/Music"
-XDG_PICTURES_DIR="$HOME/Pictures"
-XDG_PUBLICSHARE_DIR="$HOME/Public"
-XDG_TEMPLATES_DIR="$HOME/.Templates"
-XDG_VIDEOS_DIR="$HOME/Videos"
+shopt -s histappend
+PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 ```
-
 #### alias for update-alternatives
 ```
 update-alternatives \
@@ -215,8 +198,7 @@ update-alternatives \
         sctl.1 \
         /usr/share/man/man1/systemctl.1.gz
 ```
-
-##### in `/etc/bash.bashrc`:
+#### in `/etc/bash.bashrc`:
 ```
 alias start='systemctl start'
 alias stop='systemctl stop'
@@ -227,6 +209,19 @@ alias ustart='systemctl --user start'
 alias ustop='systemctl --user stop'
 alias ureload='systemctl --user reload'
 alias urestart='systemctl --user restart'
+```
+### Xorg
+#### `~/.config/user-dirs.dirs` and `/etc/xdg/user-dirs.defaults`
+Replace this with something meaningful:
+```
+XDG_DESKTOP_DIR="$HOME/Desktop"
+XDG_DOCUMENTS_DIR="$HOME/Documents"
+XDG_DOWNLOAD_DIR="$HOME/Downloads"
+XDG_MUSIC_DIR="$HOME/Music"
+XDG_PICTURES_DIR="$HOME/Pictures"
+XDG_PUBLICSHARE_DIR="$HOME/Public"
+XDG_TEMPLATES_DIR="$HOME/.Templates"
+XDG_VIDEOS_DIR="$HOME/Videos"
 ```
 ### Apps
 #### /root/.aptitude/config
