@@ -115,6 +115,7 @@ cellwriter
 ```
 
 ## Configuration
+### Base system
 ##### motd
 ```
 Hello!
@@ -161,7 +162,6 @@ Defaults        env_reset,shell_noargs
 %sudo ALL=(ALL) NOPASSWD: ALL
 %admin ALL=(ALL) NOPASSWD: ALL
 ```
-
 ##### BASH
 ```
 shopt -s histappend
@@ -172,20 +172,15 @@ PROMPT_COMMAND="history -a;$PROMPT_COMMAND"
 ```
 update_initramfs=no
 ```
+You will have to enable this back when you really want to update initramfs, because command-line won't work neither.
 
-##### /etc/environment
+##### Silent debconf
 ```
-# Suppress 'File descriptor leaked ...' spam
-LVM_SUPPRESS_FD_WARNINGS=1
-# Faster QT drawing (also install kde-config-qt-graphicssystem?)
-QT_GRAPHICSSYSTEM=native
+dpkg-reconfigure debcof
 ```
+Choose **critical**.
 
-#### /root/.aptitude/config
-```
-aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
-```
-
+### Xorg
 #### `~/.config/user-dirs.dirs` and `/etc/xdg/user-dirs.defaults`
 Replace this with something meaningful:
 ```
@@ -233,7 +228,11 @@ alias ustop='systemctl --user stop'
 alias ureload='systemctl --user reload'
 alias urestart='systemctl --user restart'
 ```
-
+### Apps
+#### /root/.aptitude/config
+```
+aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
+```
 ##### alias for parallel-ssh
 ```
 update-alternatives \
@@ -268,12 +267,16 @@ update-alternatives \
         pnuke.1 \
         /usr/share/man/man1/parallel-nuke.1.gz
 ```
-##### Silent debconf
+### Misc (can be deprecated)
+##### /etc/environment
 ```
-dpkg-reconfigure debcof
+# Suppress 'File descriptor leaked ...' spam
+LVM_SUPPRESS_FD_WARNINGS=1
+# Faster QT drawing (also install kde-config-qt-graphicssystem?)
+QT_GRAPHICSSYSTEM=native
 ```
-Choose **critical**.
+
 
 ## Configuration tips
 * It is highly recommended to limit Chrome memory usage
-http://coldattic.info/shvedsky/pro/blogs/a-foo-walks-into-a-bar/posts/40
+http://coldattic.info/shvedsky/pro/blogs/a-foo-walks-into-a-bar/posts/40y
