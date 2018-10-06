@@ -172,6 +172,10 @@ You will have to enable this back when you really want to update initramfs, beca
 dpkg-reconfigure debcof
 ```
 Choose **critical**.
+#### Remove i386 in packages list
+```
+dpkg --remove-architecture i386
+```
 ### Shell
 #### BASH
 ```
