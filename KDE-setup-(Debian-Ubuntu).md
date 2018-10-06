@@ -2,7 +2,11 @@
 * Input Devices -> Keyboard Hardware and Layout -> Advanced -> Key sequence to kill the X server
 * Configure -> Classic Tree View, Expand the first level automatically
 * Startup and Shutdown > Desktop Session > Disable the 'Confirm logout'
-* Workspace > Window Management > Task Switcher: select task switcher, turn off animation
+
+#### Task switcher
+Install `kwin-addons`
+
+* Workspace > Window Management > Task Switcher: select task switcher **Large icons**
 
 ### Task Manager
 Turn off **Cycle task with mouse wheel**
