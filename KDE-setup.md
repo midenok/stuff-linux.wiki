@@ -6,6 +6,9 @@
 ### Task Manager
 Turn off **Cycle task with mouse wheel**
 
+### Kate
+* Settings > Configure Kate > Open/Save > Advanced > Swap file: **Disable**
+
 ### Disable Tree View animation
 1. compile and run:
 ```
