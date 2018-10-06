@@ -4,7 +4,7 @@
 * Startup and Shutdown > Desktop Session > Disable the 'Confirm logout'
 
 ### Task Manager
-Turn off Cycle task with mouse wheel
+Turn off **Cycle task with mouse wheel**
 
 ### Disable Tree View animation
 1. compile and run:
