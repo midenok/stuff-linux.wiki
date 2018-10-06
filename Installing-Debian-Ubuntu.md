@@ -93,6 +93,7 @@ krusader
 kompare
 kdiff3
 knemo
+kwin-addons
 ```
 
 #### KDE (old)
