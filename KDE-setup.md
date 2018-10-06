@@ -7,6 +7,7 @@
 Turn off **Cycle task with mouse wheel**
 
 ### Kate
+#### Disable dangling .swp files
 * Settings > Configure Kate > Open/Save > Advanced > Swap file: **Disable**
 
 ### Disable Tree View animation
