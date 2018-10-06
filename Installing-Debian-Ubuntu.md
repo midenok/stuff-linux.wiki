@@ -262,6 +262,7 @@ update-alternatives \
         pnuke.1 \
         /usr/share/man/man1/parallel-nuke.1.gz
 ```
+#### [KDE-setup](https://github.com/midenok/stuff-linux/wiki/KDE-setup)
 ### Misc (can be deprecated)
 ##### /etc/environment
 ```
