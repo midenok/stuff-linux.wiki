@@ -1,3 +1,6 @@
+#### [Internal editor hotkeys](http://www.softpanorama.org/OFM/MC/mcedit.shtml#Hotkeys)
+
+### MC problem
 A long lasting disease of Midnight Commander in desynchronization of panels with command subshell.
 
 ##### To reproduce:
