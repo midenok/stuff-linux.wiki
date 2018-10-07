@@ -19,7 +19,16 @@ do-release-upgrade -f DistUpgradeViewNonInteractive
 /etc/update-manager/release-upgrades
 #### Log
 /var/log/dist-upgrade
-#### Other
-/etc/lsb-release
+#### Update `/etc/lsb-release`
+`do-release-upgrade` highly depends on `/etc/lsb-release`. Make sure it exists, otherwise fix by reinstalling `base-files`:
 
-`do-release-upgrade` highly depends on this file. Make sure it exists, otherwise fix by reinstalling `base-files`.
+    ```
+    apt-get install base-files software-properties-common python3-apt python-apt-common
+    ```
+    
+    * `base-files` contains `/etc/lsb-release` itself;
+    * `python-apt-common` contains templates to read `lsb-release`;
+    * `software-properties-common` contains `add-apt-repository` binary;
+    * `python3-apt` contains library to use templates by `add-apt-repository`.
+    
+    Alas, no one depends on each other's version properly...
