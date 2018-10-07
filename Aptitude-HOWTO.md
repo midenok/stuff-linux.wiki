@@ -30,7 +30,8 @@ Upgrades all packages of version 4:3.5.13.
 ## Config
 ### Aptitude::ProblemResolver::
 #### SolutionCost
-[Costs in the interactive dependency resolver](https://www.debian.org/doc/manuals/aptitude/ch02s03s04.en.html)
+The cost of a solution produced by the interactive dependency resolver is a value that aptitude uses to determine how “bad” that solution is. Solutions that are “better” are always displayed before solutions that are “worse”. 
+[See manual.](https://www.debian.org/doc/manuals/aptitude/ch02s03s04.en.html)
 ```
 Aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
 ```
