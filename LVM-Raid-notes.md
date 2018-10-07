@@ -1,3 +1,4 @@
+## How to make snapshot of multiple partitions
 For the purpose of making snapshot of whole vg it is possible to create vg inside lv. Does someone know any practical issues for such layered structure? Could I boot from inside inner volumes in vvg0?
 
     # lvdisplay 
@@ -201,3 +202,10 @@ Boot into different OS first.
 * http://unix.stackexchange.com/questions/7122/does-lvm-impact-performance
 * http://www.switchroot.com/how-to-rollback-a-lvm-volume-to-its-snapshot
 * http://serverfault.com/questions/461385/how-to-find-the-physical-volumes-that-hold-a-logical-volume-in-lvm
+
+## Raid notes
+### Mount Synology volume
+```
+mdadm --assemble --force /dev/md0 /dev/sdb3
+mount /dev/vg1/volume_1 /mnt
+```
