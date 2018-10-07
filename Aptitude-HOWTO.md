@@ -38,16 +38,16 @@ Aptitude::ProblemResolver::SolutionCost "removals, canceled-actions";
 
 #### StepLimit
 Default: 5000  
-Description: The maximum number of “steps” which should be performed by the problem resolver on each attempt to find a solution to a dependency problem. Decreasing this number will make aptitude “give up” sooner; increasing it will permit the search for a solution to consume much more time and memory before it is aborted. **Setting StepLimit to 0 will disable the problem resolver entirely.** The default value is large enough to accomodate commonly encountered situations, while preventing aptitude from “blowing up” if an overly complicated problem is encountered. (note: this applies only to command-line searches; in the visual interface, the resolver will continue working until it reaches a solution)
+The maximum number of “steps” which should be performed by the problem resolver on each attempt to find a solution to a dependency problem. Decreasing this number will make aptitude “give up” sooner; increasing it will permit the search for a solution to consume much more time and memory before it is aborted. **Setting StepLimit to 0 will disable the problem resolver entirely.** The default value is large enough to accomodate commonly encountered situations, while preventing aptitude from “blowing up” if an overly complicated problem is encountered. (note: this applies only to command-line searches; in the visual interface, the resolver will continue working until it reaches a solution)
 
-## Acquire::
-### Retries
+### Acquire::
+#### Retries
 Number of retries to perform. If this is non-zero APT will retry failed files the given number of times.
 
-### Queue-Mode
+#### Queue-Mode
 Queuing mode; Queue-Mode can be one of host or access which determines how APT parallelizes outgoing connections.  host means that one connection per target host will be opened, access means that one connection per URI type will be opened.
 
-### http::Dl-Limit
+#### http::Dl-Limit
 Accepts integer values in kilobytes, to throttle download speed and not slow down your browsing/email/etc. when updating. The default value is 0 which deactivates the limit and tries uses as much as possible of the bandwidth. If enabled, it will disable apt-get's parallel downloading feature.
 
 ## Links
