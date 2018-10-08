@@ -8,3 +8,5 @@ fbcon=rotate:3
 ### Links
 * https://wiki.gentoo.org/wiki/Tallscreen_Monitor
 * https://www.kernel.org/doc/Documentation/fb/fbcon.txt
+* https://www.tldp.org/HOWTO/Framebuffer-HOWTO/x1010.html
+* https://www.dafyddcrosby.com/dual-framebuffers/
