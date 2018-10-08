@@ -39,6 +39,7 @@ ascii
 bc
 debsums
 diffutils
+fbset
 file
 hdparm
 konwert
