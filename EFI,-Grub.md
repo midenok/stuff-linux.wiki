@@ -10,6 +10,6 @@ https://help.ubuntu.com/community/Grub2/Troubleshooting
 5. Run `normal`.
 
 ### Info
-`grubx64.efi` contains all settings (**prefix**, etc). Use `grub-install` to update it.
+`grubx64.efi` contains all settings (**prefix**, etc). Use `grub-install` to update it. Only this file is needed on EFI partition. Other files are loaded from boot partition (see **prefix** ^^^).
 
 `grub-install` changes EFI boot order. To restore boot order use `efibootmgr`.
