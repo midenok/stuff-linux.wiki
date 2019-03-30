@@ -178,6 +178,15 @@ Choose **critical**.
 ```
 dpkg --remove-architecture i386
 ```
+#### locale
+1. compile needed locales:
+```
+dpkg-reconfigure locales
+```
+2. edit `/etc/default/locale`
+```
+```
+https://wiki.debian.org/Locale#Standard
 ### Shell
 #### BASH
 ```
