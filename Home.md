@@ -185,6 +185,11 @@ dpkg-reconfigure locales
 ```
 2. edit `/etc/default/locale`
 ```
+LANG=en_US.UTF-8
+LC_CTYPE=ru_RU.UTF-8
+LC_COLLATE=ru_RU.UTF-8
+LC_PAPER=ru_RU.UTF-8
+LC_MEASUREMENT=ru_RU.UTF-8
 ```
 https://wiki.debian.org/Locale#Standard
 ### Shell
