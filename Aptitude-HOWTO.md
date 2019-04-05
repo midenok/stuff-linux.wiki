@@ -27,6 +27,10 @@ aptitude safe-upgrade '?version(4:3.5.13)'
 ```
 Upgrades all packages of version 4:3.5.13.
 
+#### Don't delete unused
+```
+aptitude -o Aptitude::Delete-Unused=false
+```
 ## Config
 ### Aptitude::ProblemResolver::
 #### SolutionCost
