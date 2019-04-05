@@ -22,3 +22,7 @@ QT_QPA_PLATFORMTHEME="qt5ct" qt5ct
 ```
 2. Interface tab -> reenable 'Enable gui effects'; Apply
 3. Uncheck it again; Apply
+
+### Install
+#### indicator-cpufreq
+Systray governor switcher icon.
