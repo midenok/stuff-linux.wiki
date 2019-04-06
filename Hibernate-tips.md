@@ -28,6 +28,9 @@ Systemd replaced `pm-utils`, so last one should be uninstalled.
 
 https://unix.stackexchange.com/questions/484550/pm-suspend-vs-systemctl-suspend
 
+### Add hibernate menuentry to KDE shutdown
+http://ubuntuhandbook.org/index.php/2018/05/add-hibernate-option-ubuntu-18-04/
+
 ### More info
 ```
 man systemd-sleep.conf
