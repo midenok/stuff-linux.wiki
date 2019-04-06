@@ -1,1 +1,14 @@
-resume= argument must use UUID. /dev/sdaX doesn't work.
+`resume=` argument must use UUID! `/dev/sdaX` doesn't work.
+
+Dell has a special hibernate handling which changes (temporarily, not visible by `efibootmgr`) efi boot order. After that it tries to boot some other EFI entry (presumable Windows, with some additional options). If there is no other EFI entries (in Bios), it won't boot with error "No bootable devices found".
+
+`efibootmgr` boot order differs from what is set in bios. Should figure this out.
+
+`HIBERNATE_MODE=shutdown` set in `/etc/pm/config.d/00local` will fix this (option for `/sys/power/disk`).
+
+```
+cat /sys/power/disk
+[platform] shutdown reboot suspend test_resume
+```
+
+This displays that default is `platform` mode which leads to Dell boot failure above.
