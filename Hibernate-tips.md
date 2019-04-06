@@ -4,11 +4,26 @@ Dell has a special hibernate handling which changes (temporarily, not visible by
 
 `efibootmgr` boot order differs from what is set in bios. Should figure this out.
 
+### Fix
+#### pm-utils 
 `HIBERNATE_MODE=shutdown` set in `/etc/pm/config.d/00local` will fix this (option for `/sys/power/disk`).
 
+#### systemd
+```
+cat > /etc/systemd/sleep.conf 
+[Sleep]
+HibernateMode=shutdown
+```
+
+### Hibernate method
 ```
 cat /sys/power/disk
 [platform] shutdown reboot suspend test_resume
 ```
 
 This displays that default is `platform` mode which leads to Dell boot failure above.
+
+### More info
+```
+man systemd-sleep.conf
+```
