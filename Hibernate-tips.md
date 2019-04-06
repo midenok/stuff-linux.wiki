@@ -23,6 +23,11 @@ cat /sys/power/disk
 
 This displays that default is `platform` mode which leads to Dell boot failure above.
 
+### pm-utils vs systemd
+Systemd replaced `pm-utils`, so last one should be uninstalled.
+
+https://unix.stackexchange.com/questions/484550/pm-suspend-vs-systemctl-suspend
+
 ### More info
 ```
 man systemd-sleep.conf
