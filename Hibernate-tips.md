@@ -1,0 +1,1 @@
+resume= argument must use UUID. /dev/sdaX doesn't work.
