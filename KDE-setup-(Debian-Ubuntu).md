@@ -15,6 +15,9 @@ Turn off **Cycle task with mouse wheel**
 #### Disable dangling .swp files
 * Settings > Configure Kate > Open/Save > Advanced > Swap file: **Disable**
 
+### Networks
+Install the `plasma-nm` package. After that, add it to the KDE taskbar via the Panel options > Add widgets > Networks menu
+
 ### Disable Tree View animation
 1. compile and run:
 ```
