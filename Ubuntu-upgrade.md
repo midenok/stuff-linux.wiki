@@ -10,6 +10,7 @@ do-release-upgrade -d
 ```
 #### Silent
 ```
+export DEBIAN_FRONTEND=noninteractive
 do-release-upgrade -f DistUpgradeViewNonInteractive
 ```
 ### Bugs
