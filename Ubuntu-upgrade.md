@@ -8,10 +8,11 @@ Works only from latest LTS.
 ```
 do-release-upgrade -d
 ```
-#### Silent
+#### Silent (+ cleanup)
 ```
 export DEBIAN_FRONTEND=noninteractive
 do-release-upgrade -f DistUpgradeViewNonInteractive
+rm /etc/apt/sources.list.d/*.save
 ```
 ### Bugs
 `do-release-upgrade` doesn't warn about broken network connection. Instead it says that it didn't found any new releases.
