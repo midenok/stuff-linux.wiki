@@ -2,6 +2,7 @@
 #### Generate new xorg.conf
 ```
 Xorg -configure
+mv /root/xorg.conf.new /etc/X11/xorg.conf
 ```
 #### Modify it for NVidia
 ```
