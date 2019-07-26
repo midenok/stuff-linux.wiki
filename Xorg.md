@@ -1,4 +1,13 @@
-#### Tips
+### Configure
+#### Generate new xorg.conf
+```
+Xorg -configure
+```
+#### Modify it for NVidia
+```
+nvidia-xconfig --nvidia-xinerama-info --use-edid --flip --composite --render-accel
+```
+### Tips
 From [here:](http://askubuntu.com/questions/63977/policykit-is-not-initialised-in-custom-xsession-launched-via-lightdm)
 ```
 #! /bin/bash
