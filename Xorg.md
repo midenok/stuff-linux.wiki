@@ -8,6 +8,13 @@ mv /root/xorg.conf.new /etc/X11/xorg.conf
 ```
 nvidia-xconfig --nvidia-xinerama-info --use-edid --flip --composite --render-accel
 ```
+#### Fix GLX
+```
+cd /usr/lib/xorg/modules/
+dpkg-divert --divert `pwd`/libglx.so.dist --rename `pwd`/libglx.so
+update-alternatives
+ --install `pwd`/libglx.so libglx.so `pwd`/libglx.so.390.87 10
+```
 #### Links
 * https://aweirdimagination.net/2018/12/09/nvidia-glx-not-working/
 ### Tips
