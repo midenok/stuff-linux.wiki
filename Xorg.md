@@ -8,6 +8,7 @@ mv /root/xorg.conf.new /etc/X11/xorg.conf
 ```
 nvidia-xconfig --nvidia-xinerama-info --use-edid --flip --composite --render-accel
 ```
+Run nvidia-settings and configure, then save to xorg.conf (it will update Model names).
 #### Fix GLX
 ```
 cd /usr/lib/xorg/modules/
