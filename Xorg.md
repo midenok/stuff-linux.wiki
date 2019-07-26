@@ -15,7 +15,8 @@ dpkg-divert --divert `pwd`/libglx.so.dist --rename `pwd`/libglx.so
 update-alternatives --install `pwd`/libglx.so libglx.so `pwd`/libglx.so.390.87 10
 ```
 #### Links
-* https://aweirdimagination.net/2018/12/09/nvidia-glx-not-working/
+Configure rotation and screen position:
+* https://download.nvidia.com/XFree86/Linux-x86_64/390.87/README/configtwinview.html
 ### Tips
 From [here:](http://askubuntu.com/questions/63977/policykit-is-not-initialised-in-custom-xsession-launched-via-lightdm)
 ```
