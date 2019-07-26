@@ -8,6 +8,8 @@ mv /root/xorg.conf.new /etc/X11/xorg.conf
 ```
 nvidia-xconfig --nvidia-xinerama-info --use-edid --flip --composite --render-accel
 ```
+#### Links
+* https://aweirdimagination.net/2018/12/09/nvidia-glx-not-working/
 ### Tips
 From [here:](http://askubuntu.com/questions/63977/policykit-is-not-initialised-in-custom-xsession-launched-via-lightdm)
 ```
