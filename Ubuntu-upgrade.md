@@ -3,6 +3,9 @@
 ```
 do-release-upgrade -c
 ```
+#### Requirements
+1. upgraded packages (`apt-get update && apt-get upgrade`);
+2. enough /var space (last time it asked ~2 gb of free space).
 #### Upgrade to devel
 Works only from latest LTS.
 ```
