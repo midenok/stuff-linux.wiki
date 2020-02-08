@@ -1,3 +1,13 @@
+After changing root partition you have to run:
+1.
+```
+grub-install /dev/new_partition
+```
+Try `-v` to troubleshoot.
+`grub-mkdevicemap` to make device.map.
+2.
+`update-grub`
+Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old partition many times until mount will not show it (yes, grub is **broken**!).
 ### Troubleshooting
 #### /boot/grub/x86_64-efi/normal.mod not found
 
