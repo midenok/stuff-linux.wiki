@@ -20,14 +20,14 @@
 
 ## Uninstall packages
 ```
-command-not-found
-apparmor
-appstream
-casper
-update-notifier
-update-notifier-common
-ubuntu-advantage-tools
-whoopsie
+command-not-found \
+apparmor \
+appstream \
+casper \
+update-notifier \
+update-notifier-common \
+ubuntu-advantage-tools \
+whoopsie \
 libwhoopsie
 ```
 
