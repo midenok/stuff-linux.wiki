@@ -42,5 +42,32 @@ Create  a  native Debian packages, i.e. do not generate a .orig archive, since i
 ##### -i, --indep
 Automatically set the package class to arch-independent binary, skipping the question.
 
-#### Links:
+### Configuring package with debconf
+* `debian/packagename.templates` is question templates.
+* `debian/packagename.config` is shell script which should respond on `configure` and `reconfigure` argument by running debconf frontend:
+
+```
+. /usr/share/debconf/confmodule
+```
+
+and then issuing some debconf commands:
+
+```
+    db_version 2.0
+    db_capb
+    db_input medium template_name || true
+    db_go
+    db_get template_name
+    db_stop
+```
+Each question template has a name (specified by `Template` directive) which is used in above example as `template_name`. See [man debconf-devel|https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html] for details.
+
+```
+DEBCONF_RECONFIGURE='1'
+DEBIAN_HAS_FRONTEND='1'
+DPKG_MAINTSCRIPT_ARCH='all'
+DPKG_MAINTSCRIPT_NAME='config'
+DPKG_MAINTSCRIPT_PACKAGE='sofia-vpn'
+```
+### Links:
 * [Chapter 4. Required files under the debian directory](https://www.debian.org/doc/manuals/maint-guide/dreq.en.html)
