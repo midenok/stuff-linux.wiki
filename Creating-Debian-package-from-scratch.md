@@ -71,7 +71,7 @@ Each question template has a name (specified by `Template` directive) which is u
 See [man debconf-devel](https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html) for details.
 
 #### Notes
-* Reconfigure script is run under this environment:
+##### Reconfigure script is run under this environment:
 ```
 DEBCONF_RECONFIGURE='1'
 DEBIAN_HAS_FRONTEND='1'
@@ -80,7 +80,7 @@ DPKG_MAINTSCRIPT_NAME='config'
 DPKG_MAINTSCRIPT_PACKAGE='packagename'
 ```
 
-* Templates can use variables:
+##### Templates can use variables:
 ```
 Template: ca-certificates/enable_crts
 Type: multiselect
