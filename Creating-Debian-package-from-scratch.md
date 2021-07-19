@@ -44,6 +44,12 @@ Automatically set the package class to arch-independent binary, skipping the que
 
 ### Configuring package with debconf
 * `debian/packagename.templates` is question templates.
+```
+Template: packagename/somequestion
+Type: string
+Default: default value
+Description: This question asks to enter some string:
+```
 * `debian/packagename.config` is shell script which should respond on `configure` and `reconfigure` argument by running debconf frontend:
 
 ```
@@ -55,12 +61,14 @@ and then issuing some debconf commands:
 ```
     db_version 2.0
     db_capb
-    db_input medium template_name || true
+    db_input medium packagename/somequestion || true
     db_go
-    db_get template_name
+    db_get packagename/somequestion
     db_stop
 ```
-Each question template has a name (specified by `Template` directive) which is used in above example as `template_name`. See [man debconf-devel|https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html] for details.
+Each question template has a name (specified by `Template` directive) which is used in above example as `packagename/somequestion`.
+
+See [man debconf-devel](https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html) for details.
 
 ```
 DEBCONF_RECONFIGURE='1'
