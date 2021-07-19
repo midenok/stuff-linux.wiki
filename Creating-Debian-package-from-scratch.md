@@ -92,5 +92,9 @@ db_subst ca-certificates/enable_crts enable_crts "$CERTS_AVAILABLE"
 ```
 That works only for Description and Choices fields (see SUBST in [man debconf-devel](https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html)).
 
+##### Purge current debconf settings for package
+```
+echo PURGE | debconf-communicate packagename
+```
 ### Links:
 * [Chapter 4. Required files under the debian directory](https://www.debian.org/doc/manuals/maint-guide/dreq.en.html)
