@@ -70,7 +70,8 @@ Each question template has a name (specified by `Template` directive) which is u
 
 See [man debconf-devel](https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html) for details.
 
-Reconfigure script is run under this environment:
+#### Notes
+* Reconfigure script is run under this environment:
 ```
 DEBCONF_RECONFIGURE='1'
 DEBIAN_HAS_FRONTEND='1'
@@ -78,5 +79,18 @@ DPKG_MAINTSCRIPT_ARCH='all'
 DPKG_MAINTSCRIPT_NAME='config'
 DPKG_MAINTSCRIPT_PACKAGE='packagename'
 ```
+
+* Templates can use variables:
+```
+Template: ca-certificates/enable_crts
+Type: multiselect
+Choices: ${enable_crts}
+```
+and in config script:
+```
+db_subst ca-certificates/enable_crts enable_crts "$CERTS_AVAILABLE"
+```
+That works only for Description and Choices fields (see SUBST in [man debconf-devel](https://manpages.debian.org/unstable/debconf-doc/debconf-devel.7.en.html)).
+
 ### Links:
 * [Chapter 4. Required files under the debian directory](https://www.debian.org/doc/manuals/maint-guide/dreq.en.html)
