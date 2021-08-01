@@ -94,7 +94,15 @@ That works only for Description and Choices fields (see SUBST in [man debconf-de
 
 ##### Purge current debconf settings for package
 ```
-echo PURGE | debconf-communicate packagename
+echo PURGE | debconf-communicate $packagename
+```
+##### List config files for package
+```
+dpkg-query -W -f='${Conffiles}' $packagename
 ```
 ### Links:
 * [Chapter 4. Required files under the debian directory](https://www.debian.org/doc/manuals/maint-guide/dreq.en.html)
+* [The right way to remove an obsolete conffile in a Debian package](https://raphaelhertzog.com/2010/10/07/the-right-way-to-remove-an-obsolete-conffile-in-a-debian-package/)
+* [DpkgConffileHandling (obsolete, but helpful)](https://wiki.debian.org/DpkgConffileHandling)
+* [man dpkg-maintscript-helper](https://manpages.debian.org/unstable/dpkg/dpkg-maintscript-helper.1.en.html)
+* [man dh_installdeb](https://manpages.debian.org/buster/debhelper/dh_installdeb.1.en.html)
