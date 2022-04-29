@@ -21,6 +21,7 @@
 ## Uninstall packages
 ```
 command-not-found \
+bash-completion \
 apparmor \
 appstream \
 casper \
