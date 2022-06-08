@@ -18,3 +18,8 @@ devs   : 2
 spares : 0
 ```
 That is inactive, `dmraid -si` prints the same, `dmraid -sa` prints nothing. That should be inactive as it controlled not by Linux, but by Intel RST controller.
+```
+root@lian:~# dmraid -rD
+/dev/sda: isw, "isw_bjedijgech", GROUP, ok, 937703086 sectors, data@ 0
+/dev/sdb: isw, "isw_bjedijgech", GROUP, ok, 937703086 sectors, data@ 0
+```
