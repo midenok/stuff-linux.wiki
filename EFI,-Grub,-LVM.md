@@ -11,7 +11,13 @@ Try `-v` to troubleshoot.
 Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old partition many times until mount will not show it (yes, grub is **broken**!).
 
 ### More tips
-#### EFI setup (for LVM)
+#### Copy Linux partitions with Rsync (save as /usr/local/bin/rshost)
+##### rshost
+```
+#!/bin/sh
+rsync -aUHP --delete "$@"
+```
+#### Grub setup for EFI (and LVM)
 1. Create FAT16 or FAT32 on EFI partition
 2. mount correct /boot and /boot/efi (or use --boot-directory, --efi-directory)
 3. grub-install --target=x86_64-efi
@@ -29,18 +35,13 @@ Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old pa
 ```
 update-initramfs -c -kall
 ```
-10. BIOS must be set to boot from your EFI partition.
+10. Update `fstab` on your new root.
+11. BIOS must be set to boot from your EFI partition.
 
 #### Check your grub menu
 1. under root run grub-emu, it must be foreground
 2. set focus to running terminal
 
-#### Rsync command to copy partitions
-##### rshost
-```
-#!/bin/sh
-rsync -aUHP --delete "$@"
-```
 ### Troubleshooting
 #### /boot/grub/x86_64-efi/normal.mod not found
 
