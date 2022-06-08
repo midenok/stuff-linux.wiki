@@ -25,11 +25,11 @@ rsync -aUHP --delete "$@"
 5. Turn on/off os-prober with `GRUB_DISABLE_OS_PROBER`. You must install `os-prober`. Check `/etc/grub.d/06_os-prober` to see how it builds GRUB menu, `linux-boot-prober` makes the string where root= option is taken from.
 6. `GRUB_SAVEDEFAULT` doesn't work if your /boot is on LVM. It will nag you with `diskfilter writes are not supported` in GRUB menu
 7. `update-grub`
-8. Check if `update-grub` made correct `root=` option:
-  ```
-  grep 'menuentry\s\|linux\s' /boot/grub/grub.cfg |less -S
-  ```
-  `/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
+8. Check if `update-grub` made correct `root=` and `set root` option:
+```
+grep 'menuentry\s\|linux\s\|set root' /boot/grub/grub.cfg |less -S
+```
+`root=/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
 
 9. Your initrd image must include lvm modules. Update it:
 ```
