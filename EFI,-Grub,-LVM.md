@@ -11,8 +11,8 @@ Try `-v` to troubleshoot.
 Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old partition many times until mount will not show it (yes, grub is **broken**!).
 
 ### More tips
-#### Copy Linux partitions with Rsync (save as /usr/local/bin/rshost)
-##### rshost
+#### Copy Linux partitions with Rsync
+##### (save as /usr/local/bin/rshost)
 ```
 #!/bin/sh
 rsync -aUHP --delete "$@"
