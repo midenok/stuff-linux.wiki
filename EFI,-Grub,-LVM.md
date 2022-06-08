@@ -20,23 +20,24 @@ rsync -aUHP --delete "$@"
 #### Grub setup for EFI (and LVM)
 1. Create FAT16 or FAT32 on EFI partition
 2. mount correct /boot and /boot/efi (or use --boot-directory, --efi-directory)
-3. grub-install --target=x86_64-efi
-4. Check your `/etc/default/grub`
-5. Turn on/off os-prober with `GRUB_DISABLE_OS_PROBER`. You must install `os-prober`. Check `/etc/grub.d/06_os-prober` to see how it builds GRUB menu, `linux-boot-prober` makes the string where root= option is taken from.
-6. `GRUB_SAVEDEFAULT` doesn't work if your /boot is on LVM. It will nag you with `diskfilter writes are not supported` in GRUB menu
-7. `update-grub`
-8. Check if `update-grub` made correct `root=` and `set root` option:
+3. grub-install --target=x86_64-efi --bootloader-id=Name-Your-Entry
+4. Tweak your EFI NVRAM with `efibootmgr` if needed (check `efivar`, `UEFITool` as well)
+5. Check your `/etc/default/grub`
+6. Turn on/off os-prober with `GRUB_DISABLE_OS_PROBER`. You must install `os-prober`. Check `/etc/grub.d/06_os-prober` to see how it builds GRUB menu, `linux-boot-prober` makes the string where root= option is taken from.
+7. `GRUB_SAVEDEFAULT` doesn't work if your /boot is on LVM. It will nag you with `diskfilter writes are not supported` in GRUB menu
+8. `update-grub`
+9. Check if `update-grub` made correct `root=` and `set root` option:
 ```
 grep 'menuentry\s\|linux\s\|set root' /boot/grub/grub.cfg |less -S
 ```
 `root=/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
 
-9. Your initrd image must include lvm modules. Update it:
+10. Your initrd image must include lvm modules. Update it:
 ```
 update-initramfs -c -kall
 ```
-10. Update `fstab` on your new root.
-11. BIOS must be set to boot from your EFI partition.
+11. Update `fstab` on your new root.
+12. BIOS must be set to boot from your EFI partition.
 
 #### Check your grub menu
 1. under root run `grub-emu`, it must be foreground
