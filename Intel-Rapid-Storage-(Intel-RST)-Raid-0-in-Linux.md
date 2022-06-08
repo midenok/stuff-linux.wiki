@@ -1,0 +1,6 @@
+```
+root@lian:~# dmraid -l
+...
+isw     : Intel Software RAID (0,1,5,01)
+...
+```
