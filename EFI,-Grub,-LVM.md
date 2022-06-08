@@ -20,10 +20,11 @@ Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old pa
 6. `GRUB_SAVEDEFAULT` doesn't work if your /boot is on LVM. It will nag you with `diskfilter writes are not supported` in GRUB menu
 7. `update-grub`
 8. Check if `update-grub` made correct `root=` option:
-```
-grep 'menuentry\s\|linux\s' /boot/grub/grub.cfg |less -S
-```
-`/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
+  ```
+  grep 'menuentry\s\|linux\s' /boot/grub/grub.cfg |less -S
+  ```
+  `/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
+
 9. Your initrd image must include lvm modules. Update it:
 ```
 update-initramfs -c -kall
