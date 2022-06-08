@@ -39,8 +39,16 @@ update-initramfs -c -kall
 11. BIOS must be set to boot from your EFI partition.
 
 #### Check your grub menu
-1. under root run grub-emu, it must be foreground
+1. under root run `grub-emu`, it must be foreground
+```
+grub-emu; reset
+```
 2. set focus to running terminal
+3. to close in another terminal:
+```
+killall -9 grub-emu
+```
+Yeah, it is hell buggy!
 
 ### Troubleshooting
 #### /boot/grub/x86_64-efi/normal.mod not found
