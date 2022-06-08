@@ -1,13 +1,36 @@
-After changing root partition you have to run:
-1.
+### Short tips
+After changing root partition you have to:
+1. Install GRUB somewhere
 ```
 grub-install /dev/new_partition
 ```
 Try `-v` to troubleshoot.
 `grub-mkdevicemap` to make device.map.
-2.
+2. Make GRUB menu
 `update-grub`
 Make sure `/boot/grub/grub.cfg` points to new partition. Otherwise umount old partition many times until mount will not show it (yes, grub is **broken**!).
+
+### More tips
+#### EFI setup
+1. Create FAT16 or FAT32 on EFI partition
+2. mount correct /boot and /boot/efi (or use --boot-directory, --efi-directory)
+3. grub-install --target=x86_64-efi
+4. Check your `/etc/default/grub`
+5. Turn on/off os-prober with `GRUB_DISABLE_OS_PROBER`. You must install `os-prober`. Check `/etc/grub.d/06_os-prober` to see how it builds GRUB menu, `linux-boot-prober` makes the string where root= option is taken from.
+6. `GRUB_SAVEDEFAULT` doesn't work if your /boot is on LVM. It will nag you with `diskfilter writes are not supported` in GRUB menu
+7. `update-grub`
+8. BIOS must be set to boot from your EFI partition.
+
+#### Check your grub menu
+1. under root run grub-emu, it must be foreground
+2. set focus to running terminal
+
+#### Rsync command to copy partitions
+##### rshost
+```
+#!/bin/sh
+rsync -aUHP --delete "$@"
+```
 ### Troubleshooting
 #### /boot/grub/x86_64-efi/normal.mod not found
 
