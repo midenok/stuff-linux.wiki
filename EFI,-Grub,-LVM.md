@@ -32,12 +32,13 @@ grep 'menuentry\s\|linux\s\|set root' /boot/grub/grub.cfg |less -S
 ```
 `root=/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that (something like `root=/dev/mapper/vg1-root`).
 
-10. Your initrd image must include lvm modules. Update it:
+10. Check RESUME string in `/etc/initramfs-tools/conf.d/resume`: it must point to your existing swap
+11. Your initrd image must include lvm modules. Update it:
 ```
 update-initramfs -c -kall
 ```
-11. Update `fstab` on your new root.
-12. BIOS must be set to boot from your EFI partition.
+12. Update `fstab` on your new root.
+13. BIOS must be set to boot from your EFI partition.
 
 #### Check your grub menu
 1. under root run `grub-emu`, it must be foreground
