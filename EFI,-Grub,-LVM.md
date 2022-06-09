@@ -30,7 +30,7 @@ rsync -aUHP --delete "$@"
 ```
 grep 'menuentry\s\|linux\s\|set root' /boot/grub/grub.cfg |less -S
 ```
-`root=/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that.
+`root=/dev/dm-1` is ok for LVM! Later when you run `update-grub` under your final OS it will make better value for that (something like `root=/dev/mapper/vg1-root`).
 
 10. Your initrd image must include lvm modules. Update it:
 ```
