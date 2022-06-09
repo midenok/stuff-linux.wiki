@@ -4,6 +4,8 @@ Dell has a special hibernate handling which changes (temporarily, not visible by
 
 `efibootmgr` boot order differs from what is set in bios. Should figure this out.
 
+Why there `/etc/initramfs-tools/conf.d/resume`? It doesn't work. `resume=` arg is set in `/etc/default/grub`.
+
 ### Fix
 #### pm-utils 
 `HIBERNATE_MODE=shutdown` set in `/etc/pm/config.d/00local` will fix this (option for `/sys/power/disk`).
