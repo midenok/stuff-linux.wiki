@@ -4,7 +4,7 @@ Dell has a special hibernate handling which changes (temporarily, not visible by
 
 `efibootmgr` boot order differs from what is set in bios. Should figure this out.
 
-Why there `/etc/initramfs-tools/conf.d/resume`? It doesn't work. `resume=` arg is set in `/etc/default/grub`.
+Why there `/etc/initramfs-tools/conf.d/resume`? It doesn't work. `resume=` arg is set in `/etc/default/grub`. [Check my comment](https://askubuntu.com/questions/1034185/ubuntu-18-04-cant-resume-after-hibernate).
 
 ### Fix
 #### pm-utils 
