@@ -209,3 +209,92 @@ Boot into different OS first.
 mdadm --assemble --force /dev/md0 /dev/sdb3
 mount /dev/vg1/volume_1 /mnt
 ```
+### View Raid status
+```
+cat /proc/mdstat
+mdadm -D <raid_device>
+mdadm -E <raid_node_device>
+```
+Example:
+```
+root@lian:~# cat /proc/mdstat
+Personalities : [raid0] [linear] [multipath] [raid1] [raid6] [raid5] [raid4] [raid10]
+md126 : active raid0 sda[1] sdb[0]
+      937698304 blocks super external:/md127/0 128k chunks
+
+md127 : inactive sda[1](S) sdb[0](S)
+      4784 blocks super external:imsm
+
+unused devices: <none>
+root@lian:~# mdadm -D /dev/md126
+/dev/md126:
+         Container : /dev/md/imsm0, member 0
+        Raid Level : raid0
+        Array Size : 937698304 (894.26 GiB 960.20 GB)
+      Raid Devices : 2
+     Total Devices : 2
+
+             State : clean
+    Active Devices : 2
+   Working Devices : 2
+    Failed Devices : 0
+
+        Chunk Size : 128K
+
+Consistency Policy : none
+
+
+              UUID : b280f840:64d9ef36:6f03a784:0d094c5d
+    Number   Major   Minor   RaidDevice State
+       1       8        0        0      active sync   /dev/sda
+       0       8       16        1      active sync   /dev/sdb
+root@lian:~# mdadm -E /dev/sda
+/dev/sda:
+          Magic : Intel Raid ISM Cfg Sig.
+        Version : 1.0.00
+    Orig Family : 73dd816b
+         Family : 73dd816b
+     Generation : 0000009f
+  Creation Time : Unknown
+     Attributes : All supported
+           UUID : e60eda54:1a765d57:c2cc7796:ecc6e9d3
+       Checksum : c12b2677 correct
+    MPB Sectors : 1
+          Disks : 2
+   RAID Devices : 1
+
+  Disk00 Serial : YG952300KC480BGN
+          State : active
+             Id : 00000000
+    Usable Size : 937698304 (447.13 GiB 480.10 GB)
+
+[Vortex]:
+       Subarray : 0
+           UUID : b280f840:64d9ef36:6f03a784:0d094c5d
+     RAID Level : 0
+        Members : 2
+          Slots : [UU]
+    Failed disk : 0
+      This Slot : 0
+    Sector Size : 512
+     Array Size : 1875396608 (894.26 GiB 960.20 GB)
+   Per Dev Size : 937698568 (447.13 GiB 480.10 GB)
+  Sector Offset : 0
+    Num Stripes : 3662884
+     Chunk Size : 128 KiB
+       Reserved : 0
+  Migrate State : idle
+      Map State : normal
+    Dirty State : clean
+     RWH Policy : off
+      Volume ID : 1
+
+  Disk01 Serial : YG952401WA480BGN
+          State : active
+             Id : 00000001
+    Usable Size : 937698304 (447.13 GiB 480.10 GB)
+```
+### Make node device if it is deleted and raid is started
+```
+mknod /dev/md1 b 9 1
+```
