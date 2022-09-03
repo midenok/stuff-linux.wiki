@@ -187,6 +187,12 @@ Better boot into different (not on LV0) OS first.
 ```
 # lvcreate -l<size> -s /dev/vg1/lv0 -n lv1
 ```
+Note: now it doesn't work (vg1 is now vg0).
+```
+Not using device /dev/vg0/lv1 for PV YOUR-PV-UUID-...
+PV prefers device /dev/vg0/lv0 because device name matches previous.
+Cannot activate LVs in VG vg1 while PVs appear on duplicate devices.
+```
 #### Merge snapshot
 Can be issued from LV1 OS but will apply on next reboot.
 ```
