@@ -1,7 +1,7 @@
-### Parallel build and disable tests
+### Parallel build, binary-only, disable tests
 ```
 export DEB_BUILD_OPTIONS='parallel=16 nocheck'
-fakeroot debian/rules binary
+fakeroot debian/rules binary-arch
 ```
 [More ways to build](https://askubuntu.com/questions/337093/how-to-run-parallel-make-with-debuild)
 
