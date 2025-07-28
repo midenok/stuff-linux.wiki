@@ -187,13 +187,47 @@ Better boot into different (not on LV0) OS first.
 ```
 # lvcreate -l<size> -s /dev/vg1/lv0 -n lv1
 ```
-Note: now it doesn't work (vg1 is now vg0).
+Note: now it doesn't work without more config (vg1 is now vg0).
 ```
 Not using device /dev/vg0/lv1 for PV YOUR-PV-UUID-...
 PV prefers device /dev/vg0/lv0 because device name matches previous.
 Cannot activate LVs in VG vg1 while PVs appear on duplicate devices.
 ```
-Note: now it works again!
+To overcome same UUID problem you have to filter out one of the PVs (depending on which one you want to use):
+```diff
+--- /etc/lvm/lvm.conf
++++ /etc/lvm/lvm.conf
+@@ -154,6 +154,7 @@ Hunk #1, /etc/lvm/lvm.conf devices {
+@@ -163,7 +164,13 @@ Hunk #2, lvm/lvm.conf devices {
+        # The syntax is the same as devices/filter. Devices rejected by
+        # global_filter are not opened by LVM.
+        # This configuration option has an automatic default value.
+-       # global_filter = [ "a|.*|" ]
++       global_filter = [
++        "r|^/dev/mapper/vg01-lv02|",
++        "r|^/dev/vg01/lv02$|",
++        "r|^/dev/disk/by-id/dm-name-vg01-lv02$|",
++        "r|^/dev/dm-|",
++        "r|^/dev/disk/by-id/dm-uuid-LVM-rsZcF3tOILfsuqArkMA5xPlrv2Cz3iifp2Y6xqHsup8QjYQ3InbJot0jQvjGW4WM$|",
++        "a|.*|" ]
+
+        # Configuration option devices/types.
+        # List of additional acceptable block device types.
+```
+Check everything loaded correctly:
+```
+# vgchange -ay
+  1 logical volume(s) in volume group "vg0" now active
+  4 logical volume(s) in volume group "vg1" now active
+  2 logical volume(s) in volume group "vg01" now active
+  4 logical volume(s) in volume group "vg11" now active
+```
+Update initramfs for new lvm.conf(otherwise boot will fail):
+```
+update-initramfs -u -k all
+```
+or chroot first if you booted from other system.
+
 #### Merge snapshot (rollback further LV0 changes after LV1 created)
 Can be issued from LV1 OS but will apply on next reboot.
 ```
