@@ -222,7 +222,7 @@ Find out full dm-uuid-LVM- name or check everything loaded correctly with `vgcha
   2 logical volume(s) in volume group "vg01" now active
   4 logical volume(s) in volume group "vg11" now active
 ```
-Update initramfs for new lvm.conf(otherwise boot will fail):
+Update initramfs for new lvm.conf (otherwise boot will fail):
 ```
 update-initramfs -u -k all
 ```
