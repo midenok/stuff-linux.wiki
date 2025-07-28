@@ -187,7 +187,7 @@ Better boot into different (not on LV0) OS first.
 ```
 # lvcreate -l<size> -s /dev/vg1/lv0 -n lv1
 ```
-Note: now it doesn't work without more config (vg1 is now vg0).
+Note: now it doesn't work without more config (vg1 is now duplicate of vg0 with same UUID).
 ```
 Not using device /dev/vg0/lv1 for PV YOUR-PV-UUID-...
 PV prefers device /dev/vg0/lv0 because device name matches previous.
@@ -204,17 +204,17 @@ To overcome same UUID problem you have to filter out one of the PVs (depending o
         # This configuration option has an automatic default value.
 -       # global_filter = [ "a|.*|" ]
 +       global_filter = [
-+        "r|^/dev/mapper/vg01-lv02|",
-+        "r|^/dev/vg01/lv02$|",
-+        "r|^/dev/disk/by-id/dm-name-vg01-lv02$|",
++        "r|^/dev/mapper/vg1-lv1|",
++        "r|^/dev/vg1/lv1$|",
++        "r|^/dev/disk/by-id/dm-name-vg1-lv1$|",
 +        "r|^/dev/dm-|",
-+        "r|^/dev/disk/by-id/dm-uuid-LVM-rsZcF3tOILfsuqArkMA5xPlrv2Cz3iifp2Y6xqHsup8QjYQ3InbJot0jQvjGW4WM$|",
++        "r|^/dev/disk/by-id/dm-uuid-LVM-rsZcF3tOIL...vjGW4WM$|",
 +        "a|.*|" ]
 
         # Configuration option devices/types.
         # List of additional acceptable block device types.
 ```
-Check everything loaded correctly:
+Find out full dm-uuid-LVM- name or check everything loaded correctly with `vgchange -ay`:
 ```
 # vgchange -ay
   1 logical volume(s) in volume group "vg0" now active
