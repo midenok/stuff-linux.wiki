@@ -193,12 +193,13 @@ Not using device /dev/vg0/lv1 for PV YOUR-PV-UUID-...
 PV prefers device /dev/vg0/lv0 because device name matches previous.
 Cannot activate LVs in VG vg1 while PVs appear on duplicate devices.
 ```
-#### Merge snapshot
+Note: now it works again!
+#### Merge snapshot (rollback further LV0 changes after LV1 created)
 Can be issued from LV1 OS but will apply on next reboot.
 ```
 # lvconvert --merge /dev/vg1/lv1
 ```
-#### Rollback snapshot
+#### Drop the snapshot (rollback any LV1 changes, keep LV0 changes)
 Boot into different OS first.
 ```
 # vgremove -f /dev/vvg1 # Make sure vvg1 is INSIDE lv1!
