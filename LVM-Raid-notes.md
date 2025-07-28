@@ -208,13 +208,13 @@ To overcome same UUID problem you have to filter out one of the PVs (depending o
 +        "r|^/dev/vg1/lv1$|",
 +        "r|^/dev/disk/by-id/dm-name-vg1-lv1$|",
 +        "r|^/dev/dm-|",
-+        "r|^/dev/disk/by-id/dm-uuid-LVM-rsZcF3tOIL...vjGW4WM$|",
++        "r|^/dev/disk/by-id/dm-uuid-LVM-|",
 +        "a|.*|" ]
 
         # Configuration option devices/types.
         # List of additional acceptable block device types.
 ```
-Find out full dm-uuid-LVM- name or check everything loaded correctly with `vgchange -ay`:
+Check everything loaded correctly with `vgchange -ay`:
 ```
 # vgchange -ay
   1 logical volume(s) in volume group "vg0" now active
