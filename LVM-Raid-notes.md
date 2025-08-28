@@ -187,6 +187,10 @@ Better boot into different (not on LV0) OS first.
 ```
 # lvcreate -l<size> -s /dev/vg1/lv0 -n lv1
 ```
+Example:
+```
+lvcreate -l100%FREE -s /dev/vg01/lv01 -n lv01s
+```
 Note: now it doesn't work without more config (vg1 is now duplicate of vg0 with same UUID).
 ```
 Not using device /dev/vg0/lv1 for PV YOUR-PV-UUID-...
